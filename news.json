@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:59:45.036Z",
+  "generatedAt": "2026-11-29T23:56:38.473Z",
   "items": [
     {
       "cat": "politica",
@@ -29,9 +29,17 @@
       "cat": "politica",
       "title": "Torneremo a votare anche per le province?",
       "summary": "Sembrerebbe l'intenzione del governo, a meno che non sia solo un trucco di Giorgia Meloni per tenersi buona la Lega",
-      "fullSummary": "Sembrerebbe l'intenzione del governo, a meno che non sia solo un trucco di Giorgia Meloni per tenersi buona la Lega",
+      "fullSummary": "Secondo quanto riportato nell'articolo, il Consiglio dei ministri ha approvato un disegno di legge delega per riformare il Testo unico degli enti locali e ripristinare l’elezione diretta dei presidenti e dei consigli provinciali — con turno unico e premio di maggioranza — insieme al reintegro della giunta.\n\nL'elezione diretta era stata abolita nel 2014 con la riforma Delrio del governo Renzi, che aveva trasformato le province in enti di secondo livello guidati da un'assemblea di sindaci e con cariche elette indirettamente. Quel progetto, rimasto a metà dopo la bocciatura del referendum costituzionale del 2016 che ne prevedeva la totale cancellazione, ha generato disfunzioni amministrative: molte competenze sono state accentrate nelle regioni violando il principio di sussidiarietà, e gli organi provinciali hanno subito un disallineamento nei mandati (quattro anni per il presidente, due per il consiglio). Inoltre, pur mantenendo responsabilità su strade, trasporti, ambiente ed edilizia scolastica superiore, le province sono state private di risorse adeguate e di circa 16mila funzionari, prepensionati o ricollocati con conseguente aumento della spesa pubblica.\n\nIl provvedimento approvato rappresenta una storica battaglia della Lega per valorizzare le autonomie territoriali, a lungo frenata da Giorgia Meloni per timore di alimentare accuse sulla creazione di un «poltronificio», come spiegato dal ministro Roberto Calderoli. La misura consente inoltre a partiti in calo di consensi, quali Lega e Forza Italia, di offrire nuovi incarichi politici a candidati esclusi dal parlamento per effetto della nuova legge elettorale.\n\nIl percorso legislativo resta però lungo e complesso: trattandosi di una delega, richiederà l'approvazione delle Camere, la redazione della legge da parte del governo entro un anno e un'ulteriore pronuncia parlamentare, coinvolgendo quasi certamente un esecutivo successivo. Secondo il presidente dell'Unione delle province Enzo Lattuca, l'elezione diretta non potrà dunque concretizzarsi prima del 2029.",
       "source": "Il Post",
       "url": "https://www.ilpost.it/2026/11/27/elezioni-ripristino-province/"
+    },
+    {
+      "cat": "mondo",
+      "title": "I templi in Giappone hanno un problema di furti di tegole",
+      "summary": "Molti hanno i tetti ricoperti di rame, il cui prezzo è aumentato tantissimo per l'espansione del settore dell'AI",
+      "fullSummary": "Molti hanno i tetti ricoperti di rame, il cui prezzo è aumentato tantissimo per l'espansione del settore dell'AI",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/11/29/giappone-tetti-templi-shintoisti-rame-furti/"
     },
     {
       "cat": "mondo",
@@ -58,12 +66,20 @@
       "url": "https://www.ilpost.it/2026/11/29/starlink-iran-washington-post/"
     },
     {
-      "cat": "mondo",
-      "title": "I morti per ebola nella Repubblica Democratica del Congo sono più di 6.000",
+      "cat": "sport",
+      "title": "Kimi Antonelli ha vinto il Gran Premio del Qatar di Formula 1",
       "summary": "",
-      "fullSummary": "I morti per ebola nella Repubblica Democratica del Congo sono più di 6.000",
+      "fullSummary": "Kimi Antonelli ha vinto il Gran Premio del Qatar di Formula 1",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/11/29/morti-ebola-congo-6000/"
+      "url": "https://www.ilpost.it/2026/11/29/kimi-antonelli-vinto-gran-premio-qatar-mondiale-formula-1/"
+    },
+    {
+      "cat": "sport",
+      "title": "Sara Casasola ha vinto una gara della Coppa del Mondo di ciclocross: è la prima italiana a riuscirci dal 2015",
+      "summary": "",
+      "fullSummary": "Sara Casasola ha vinto una gara della Coppa del Mondo di ciclocross: è la prima italiana a riuscirci dal 2015",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/11/29/sara-casasola-vinto-gara-coppa-mondo-ciclocross-tabor/"
     },
     {
       "cat": "sport",
@@ -80,22 +96,6 @@
       "fullSummary": "Raúl Fernández ha vinto il Gran Premio di Valencia, l&#8217;ultimo della stagione di MotoGP",
       "source": "Il Post",
       "url": "https://www.ilpost.it/2026/11/29/raul-fernandez-gran-premio-di-valencia-motogp-marc-marquez/"
-    },
-    {
-      "cat": "sport",
-      "title": "L’Arsenal non uscirà da Londra per quasi due mesi",
-      "summary": "La squadra inglese di calcio giocherà undici partite consecutive nella sua città, sia in casa che \"in trasferta\"",
-      "fullSummary": "La squadra inglese di calcio giocherà undici partite consecutive nella sua città, sia in casa che \"in trasferta\"",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/11/29/arsenal-11-partite-londra-premier-league-champions-league/"
-    },
-    {
-      "cat": "sport",
-      "title": "La Spagna ha vinto la seconda semifinale di Coppa Davis, e giocherà in finale con l&#8217;Italia",
-      "summary": "",
-      "fullSummary": "La Spagna ha vinto la seconda semifinale di Coppa Davis, e giocherà in finale con l&#8217;Italia",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/11/28/spagna-vinto-semifinale-coppa-davis-gran-bretagna-finale-italia/"
     },
     {
       "cat": "scienza",
