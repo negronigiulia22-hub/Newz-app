@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-11-29T06:55:06.102Z",
+  "generatedAt": "2026-11-29T17:59:45.036Z",
   "items": [
+    {
+      "cat": "politica",
+      "title": "67 donne uccise, 15 femminicidi contestati: perché?",
+      "summary": "Il nuovo reato esiste da un anno ma spesso non viene riconosciuto, anche in casi che le statistiche ufficiali registrano come femminicidi",
+      "fullSummary": "Il nuovo reato esiste da un anno ma spesso non viene riconosciuto, anche in casi che le statistiche ufficiali registrano come femminicidi",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/11/29/67-donne-uccise-15-femminicidi-contestati-perche/"
+    },
+    {
+      "cat": "politica",
+      "title": "L&#8217;Emilia-Romagna contro il governo per i pochi soldi alla sanità",
+      "summary": "Minaccia di fare ricorso alla Corte costituzionale per i fondi insufficienti previsti nella legge di bilancio, in uno scontro che va avanti …",
+      "fullSummary": "Minaccia di fare ricorso alla Corte costituzionale per i fondi insufficienti previsti nella legge di bilancio, in uno scontro che va avanti da settimane",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/11/29/emilia-romagna-fondi-sanita-legge-di-bilancio-2027/"
+    },
     {
       "cat": "politica",
       "title": "Il governo non può davvero opporsi all&#8217;aumento dello stipendio dei magistrati",
@@ -18,52 +34,60 @@
       "url": "https://www.ilpost.it/2026/11/27/elezioni-ripristino-province/"
     },
     {
-      "cat": "politica",
-      "title": "Come si fa una selezione tra migliaia di emendamenti alla legge di bilancio",
-      "summary": "È un ingrato lavoro che svolge la commissione Bilancio, dove si decide quali sono gli “inammissibili”, i “segnalati” e i “super segnalati”: …",
-      "fullSummary": "È un ingrato lavoro che svolge la commissione Bilancio, dove si decide quali sono gli “inammissibili”, i “segnalati” e i “super segnalati”: cioè?",
+      "cat": "mondo",
+      "title": "In Israele sono già falliti i negoziati per un governo di unità nazionale",
+      "summary": "L'aveva proposto Netanyahu al capo dell'opposizione Gadi Eisenkot, che ha rifiutato per tentare di governare con la sua coalizione",
+      "fullSummary": "L'aveva proposto Netanyahu al capo dell'opposizione Gadi Eisenkot, che ha rifiutato per tentare di governare con la sua coalizione",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/11/26/legge-di-bilancio-emendamenti-commissione-bilancio-ammissibili-segnalati/"
-    },
-    {
-      "cat": "politica",
-      "title": "Il “decreto scuola” è legge, nonostante le divisioni nella maggioranza",
-      "summary": "Il parlamento ha approvato le discusse norme sugli sconti ai libri scolastici digitali, ma vuole già cambiarle, e quelle sugli studenti stra…",
-      "fullSummary": "Il parlamento ha approvato le discusse norme sugli sconti ai libri scolastici digitali, ma vuole già cambiarle, e quelle sugli studenti stranieri",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/11/26/decreto-scuola-legge-libri-digitali-ebook/"
+      "url": "https://www.ilpost.it/2026/11/29/israele-unita-nazionale-negoziati/"
     },
     {
       "cat": "mondo",
-      "title": "Un attacco aereo dell&#8217;esercito birmano su un matrimonio ha ucciso 21 persone, tra cui cinque bambini",
+      "title": "In Iran cominciano a mancare elettricità e riscaldamento",
+      "summary": "E il regime ha tagliato sussidi a cibo e benzina: sono gli effetti dell'embargo degli Stati Uniti",
+      "fullSummary": "E il regime ha tagliato sussidi a cibo e benzina: sono gli effetti dell'embargo degli Stati Uniti",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/11/29/iran-austerita-crisi/"
+    },
+    {
+      "cat": "mondo",
+      "title": "L&#8217;Iran avrebbe usato Starlink per colpire obiettivi statunitensi durante la guerra in Medio Oriente, secondo il Washington Post",
       "summary": "",
-      "fullSummary": "Un attacco aereo dell&#8217;esercito birmano su un matrimonio ha ucciso 21 persone, tra cui cinque bambini",
+      "fullSummary": "L&#8217;Iran avrebbe usato Starlink per colpire obiettivi statunitensi durante la guerra in Medio Oriente, secondo il Washington Post",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/11/28/attacco-birmania-persone-uccise/"
+      "url": "https://www.ilpost.it/2026/11/29/starlink-iran-washington-post/"
     },
     {
       "cat": "mondo",
-      "title": "Un tribunale dell&#8217;ONU ha rigettato il ricorso dell&#8217;Argentina per bloccare un progetto petrolifero britannico alle Falkland/Malvinas",
+      "title": "I morti per ebola nella Repubblica Democratica del Congo sono più di 6.000",
       "summary": "",
-      "fullSummary": "Un tribunale dell&#8217;ONU ha rigettato il ricorso dell&#8217;Argentina per bloccare un progetto petrolifero britannico alle Falkland/Malvinas",
+      "fullSummary": "I morti per ebola nella Repubblica Democratica del Congo sono più di 6.000",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/11/28/tribunale-del-mare-argentina-sea-lion/"
+      "url": "https://www.ilpost.it/2026/11/29/morti-ebola-congo-6000/"
     },
     {
-      "cat": "mondo",
-      "title": "Il primo ministro iracheno si sta assumendo grossi rischi",
-      "summary": "Ali al Zaidi è in carica da sei mesi e sta cercando di imporsi su due dei gruppi più potenti del paese, contando sul sostegno di Trump",
-      "fullSummary": "Ali al Zaidi è in carica da sei mesi e sta cercando di imporsi su due dei gruppi più potenti del paese, contando sul sostegno di Trump",
+      "cat": "sport",
+      "title": "Marc Márquez prima, durante e dopo la sua ultima gara in MotoGP",
+      "summary": "È arrivato secondo nel Gran Premio di Valencia, ma soprattutto ha festeggiato il suo decimo titolo mondiale e una carriera eccezionale",
+      "fullSummary": "È arrivato secondo nel Gran Premio di Valencia, ma soprattutto ha festeggiato il suo decimo titolo mondiale e una carriera eccezionale",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/11/28/primo-ministro-iracheno-contro-milizie-sciite-curdi/"
+      "url": "https://www.ilpost.it/2026/11/29/marc-marquez-ultima-gara-motogp-valencia/"
     },
     {
-      "cat": "mondo",
-      "title": "Un&#8217;esplosione vicino a una scuola in Afghanistan ha ucciso almeno 7 persone e ne ha ferite 97",
+      "cat": "sport",
+      "title": "Raúl Fernández ha vinto il Gran Premio di Valencia, l&#8217;ultimo della stagione di MotoGP",
       "summary": "",
-      "fullSummary": "Un&#8217;esplosione vicino a una scuola in Afghanistan ha ucciso almeno 7 persone e ne ha ferite 97",
+      "fullSummary": "Raúl Fernández ha vinto il Gran Premio di Valencia, l&#8217;ultimo della stagione di MotoGP",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/11/28/esplosione-scuola-afghanistan-esplosivo/"
+      "url": "https://www.ilpost.it/2026/11/29/raul-fernandez-gran-premio-di-valencia-motogp-marc-marquez/"
+    },
+    {
+      "cat": "sport",
+      "title": "L’Arsenal non uscirà da Londra per quasi due mesi",
+      "summary": "La squadra inglese di calcio giocherà undici partite consecutive nella sua città, sia in casa che \"in trasferta\"",
+      "fullSummary": "La squadra inglese di calcio giocherà undici partite consecutive nella sua città, sia in casa che \"in trasferta\"",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/11/29/arsenal-11-partite-londra-premier-league-champions-league/"
     },
     {
       "cat": "sport",
@@ -74,28 +98,12 @@
       "url": "https://www.ilpost.it/2026/11/28/spagna-vinto-semifinale-coppa-davis-gran-bretagna-finale-italia/"
     },
     {
-      "cat": "sport",
-      "title": "Due ventenni ai Mondiali di scacchi",
-      "summary": "Mentre il numero uno al mondo, che ha 35 anni, preferisce fare altro",
-      "fullSummary": "Mentre il numero uno al mondo, che ha 35 anni, preferisce fare altro",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/11/28/mondiali-di-scacchi-2026-assenza-magnus-carlsen/"
-    },
-    {
-      "cat": "sport",
-      "title": "Il disastro aereo della Chapecoense, dieci anni fa",
-      "summary": "Morì quasi un'intera squadra di calcio brasiliana perché il volo charter su cui viaggiava rimase senza carburante e precipitò in Colombia",
-      "fullSummary": "Morì quasi un'intera squadra di calcio brasiliana perché il volo charter su cui viaggiava rimase senza carburante e precipitò in Colombia",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/11/28/chapecoense-aereo-disastro-dieci-anni/"
-    },
-    {
-      "cat": "sport",
-      "title": "L&#8217;Italia è di nuovo in finale di Coppa Davis",
-      "summary": "Ha vinto contro la Repubblica Ceca per due partite a una, con un po' di sofferenza e il contributo decisivo di Lorenzo Musetti",
-      "fullSummary": "Ha vinto contro la Repubblica Ceca per due partite a una, con un po' di sofferenza e il contributo decisivo di Lorenzo Musetti",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/11/27/italia-coppa-davis-finale/"
+      "cat": "scienza",
+      "title": "Vitamina D: attenti alle carenze in estate",
+      "summary": "Bassi livelli di vitamina D nei mesi invernali non indicano necessariamente la necessità di un&#039;integrazione: diverso è il discorso nei …",
+      "fullSummary": "Bassi livelli di vitamina D nei mesi invernali non indicano necessariamente la necessità di un&#039;integrazione: diverso è il discorso nei mesi estivi.",
+      "source": "Focus.it",
+      "url": "https://www.focus.it/scienza/salute/vitamina-d-per-capire-se-manca-meglio-misurarla-in-estate"
     },
     {
       "cat": "scienza",
@@ -122,12 +130,12 @@
       "url": "https://www.focus.it/scienza/salute/dieta-sana-o-attivita-fisica-che-cosa-conta-di-piu-se-vuoi-vivere-a-lungo"
     },
     {
-      "cat": "scienza",
-      "title": "Parmitano: &quot;Non ci accontenteremo delle macchine&quot;",
-      "summary": "Focus incontra Luca Parmitano, primo astronauta europeo del programma Artemis, al Museo della Scienza di Milano. Quali sfide per il ritorno …",
-      "fullSummary": "Focus incontra Luca Parmitano, primo astronauta europeo del programma Artemis, al Museo della Scienza di Milano. Quali sfide per il ritorno sulla luna?",
+      "cat": "storia",
+      "title": "Quando sono nate le case popolari?",
+      "summary": "Voluto dal banchiere Jakob Fugger nel 1516, questo complesso di edilizia popolare funziona ancora oggi secondo le regole originali: i reside…",
+      "fullSummary": "Voluto dal banchiere Jakob Fugger nel 1516, questo complesso di edilizia popolare funziona ancora oggi secondo le regole originali: i residenti bisognosi pagano un canone simbolico e dedicano tre preghiere al giorno al loro benefattore.",
       "source": "Focus.it",
-      "url": "https://www.focus.it/scienza/spazio/artemis-III-luca-parmitano-non-ci-accontenteremo-delle-macchine-esplorazione-umana-ancora-necessaria-il-video"
+      "url": "https://www.focus.it/cultura/storia/edilizia-popolare-nel-quartiere-tedesco-di-fuggerei-l-affitto-costa-88-centesimi-all-anno-da-piu-di500-anni"
     },
     {
       "cat": "storia",
@@ -152,14 +160,6 @@
       "fullSummary": "Quasi assente nel Vecchio Testamento, il diavolo si afferm&amp;ograve; solo con il cristianesimo, ma ha antenati mesopotamici, persiani e greci. Prima di diventare una creatura mostruosa nel Medioevo, fu immaginato dai primi cristiani come un essere angelico.",
       "source": "Focus.it",
       "url": "https://www.focus.it/cultura/storia/da-quando-abbiamo-paura-del-diavolo"
-    },
-    {
-      "cat": "storia",
-      "title": "Quando cadde Babilonia? Forse nel 1587 a.C.",
-      "summary": "Uno studio su PNAS misura il carbonio 14 negli anelli di antiche travi turche e propone di spostare la caduta di Babilonia dal 1595 al 1587 …",
-      "fullSummary": "Uno studio su PNAS misura il carbonio 14 negli anelli di antiche travi turche e propone di spostare la caduta di Babilonia dal 1595 al 1587 a.C. circa.",
-      "source": "Focus.it",
-      "url": "https://www.focus.it/cultura/storia/caduta-di-babilonia-la-data-dei-libri-di-scuola-cambia"
     },
     {
       "cat": "tech",
