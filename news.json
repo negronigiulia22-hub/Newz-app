@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T23:56:38.473Z",
+  "generatedAt": "2026-11-30T07:15:47.995Z",
   "items": [
     {
       "cat": "politica",
@@ -29,7 +29,7 @@
       "cat": "politica",
       "title": "Torneremo a votare anche per le province?",
       "summary": "Sembrerebbe l'intenzione del governo, a meno che non sia solo un trucco di Giorgia Meloni per tenersi buona la Lega",
-      "fullSummary": "Secondo quanto riportato nell'articolo, il Consiglio dei ministri ha approvato un disegno di legge delega per riformare il Testo unico degli enti locali e ripristinare l’elezione diretta dei presidenti e dei consigli provinciali — con turno unico e premio di maggioranza — insieme al reintegro della giunta.\n\nL'elezione diretta era stata abolita nel 2014 con la riforma Delrio del governo Renzi, che aveva trasformato le province in enti di secondo livello guidati da un'assemblea di sindaci e con cariche elette indirettamente. Quel progetto, rimasto a metà dopo la bocciatura del referendum costituzionale del 2016 che ne prevedeva la totale cancellazione, ha generato disfunzioni amministrative: molte competenze sono state accentrate nelle regioni violando il principio di sussidiarietà, e gli organi provinciali hanno subito un disallineamento nei mandati (quattro anni per il presidente, due per il consiglio). Inoltre, pur mantenendo responsabilità su strade, trasporti, ambiente ed edilizia scolastica superiore, le province sono state private di risorse adeguate e di circa 16mila funzionari, prepensionati o ricollocati con conseguente aumento della spesa pubblica.\n\nIl provvedimento approvato rappresenta una storica battaglia della Lega per valorizzare le autonomie territoriali, a lungo frenata da Giorgia Meloni per timore di alimentare accuse sulla creazione di un «poltronificio», come spiegato dal ministro Roberto Calderoli. La misura consente inoltre a partiti in calo di consensi, quali Lega e Forza Italia, di offrire nuovi incarichi politici a candidati esclusi dal parlamento per effetto della nuova legge elettorale.\n\nIl percorso legislativo resta però lungo e complesso: trattandosi di una delega, richiederà l'approvazione delle Camere, la redazione della legge da parte del governo entro un anno e un'ulteriore pronuncia parlamentare, coinvolgendo quasi certamente un esecutivo successivo. Secondo il presidente dell'Unione delle province Enzo Lattuca, l'elezione diretta non potrà dunque concretizzarsi prima del 2029.",
+      "fullSummary": "Sembrerebbe l'intenzione del governo, a meno che non sia solo un trucco di Giorgia Meloni per tenersi buona la Lega",
       "source": "Il Post",
       "url": "https://www.ilpost.it/2026/11/27/elezioni-ripristino-province/"
     },
@@ -99,6 +99,14 @@
     },
     {
       "cat": "scienza",
+      "title": "Il pendolarismo nuoce alla salute (del cuore)",
+      "summary": "Stiamo seduti, ma il nostro cuore accelera: uno studio su 57 pendolari mostra che guidare può danneggiare la salute cardiaca (e se siamo già…",
+      "fullSummary": "Stiamo seduti, ma il nostro cuore accelera: uno studio su 57 pendolari mostra che guidare può danneggiare la salute cardiaca (e se siamo già ansiosi è anche peggio).",
+      "source": "Focus.it",
+      "url": "https://www.focus.it/scienza/salute/Andare-lavoro-guidando-auto-nuoce-salute-cuore"
+    },
+    {
+      "cat": "scienza",
       "title": "Vitamina D: attenti alle carenze in estate",
       "summary": "Bassi livelli di vitamina D nei mesi invernali non indicano necessariamente la necessità di un&#039;integrazione: diverso è il discorso nei …",
       "fullSummary": "Bassi livelli di vitamina D nei mesi invernali non indicano necessariamente la necessità di un&#039;integrazione: diverso è il discorso nei mesi estivi.",
@@ -122,12 +130,12 @@
       "url": "https://www.focus.it/scienza/scienze/dati-truccati-embrioni-modificati-e-finte-analisi-5-clamorose-frodi-scientifiche"
     },
     {
-      "cat": "scienza",
-      "title": "Dieta o esercizio: quale conta di più?",
-      "summary": "Dieta ed esercizio sono fondamentali per la longevità (e non bisogna scegliere!), ma quale dei due è più potente, nel mantenerci in salute?",
-      "fullSummary": "Dieta ed esercizio sono fondamentali per la longevità (e non bisogna scegliere!), ma quale dei due è più potente, nel mantenerci in salute?",
+      "cat": "storia",
+      "title": "Amadeo Giannini: il banchiere degli esclusi",
+      "summary": "Amadeo Giannini, figlio di emigrati liguri, apr&amp;igrave; la sua banca in un ex saloon di San Francisco per dare credito agli esclusi: dop…",
+      "fullSummary": "Amadeo Giannini, figlio di emigrati liguri, apr&amp;igrave; la sua banca in un ex saloon di San Francisco per dare credito agli esclusi: dopo aver salvato i capitali dal terremoto del 1906 su un carretto, fond&amp;ograve; la Bank of America, ma mor&amp;igrave; povero.",
       "source": "Focus.it",
-      "url": "https://www.focus.it/scienza/salute/dieta-sana-o-attivita-fisica-che-cosa-conta-di-piu-se-vuoi-vivere-a-lungo"
+      "url": "https://www.focus.it/cultura/storia/chi-fondo-la-bank-of-america-amedeo-giannini-un-italoamericano-che-rifiuto-di-diventare-milionario"
     },
     {
       "cat": "storia",
@@ -152,14 +160,6 @@
       "fullSummary": "All&#039;ingresso lo sguardo &amp;egrave; disteso, ventiquattro ore dopo restano occhiaie e il peso delle emergenze notturne. Nato nel 2014 a Granada dall&#039;idea della specializzanda Leticia Ruiz Rivera, il progetto &lt;em data-path-to-node=&quot;4&quot; data-index-in-node=&quot;198&quot;&gt;L&amp;iacute;mites&lt;/em&gt; ha fatto a lungo discutere e torna oggi d&#039;attualit&amp;agrave; sul lato pi&amp;ugrave; umano e fragile di chi cura.",
       "source": "Focus.it",
       "url": "https://www.focus.it/cultura/arte/cosa-cambia-sul-viso-di-un-medico-dopo-24-ore-in-corsia-la-storia-di-l-mites"
-    },
-    {
-      "cat": "storia",
-      "title": "Da quando abbiamo paura del diavolo?",
-      "summary": "Quasi assente nel Vecchio Testamento, il diavolo si afferm&amp;ograve; solo con il cristianesimo, ma ha antenati mesopotamici, persiani e gr…",
-      "fullSummary": "Quasi assente nel Vecchio Testamento, il diavolo si afferm&amp;ograve; solo con il cristianesimo, ma ha antenati mesopotamici, persiani e greci. Prima di diventare una creatura mostruosa nel Medioevo, fu immaginato dai primi cristiani come un essere angelico.",
-      "source": "Focus.it",
-      "url": "https://www.focus.it/cultura/storia/da-quando-abbiamo-paura-del-diavolo"
     },
     {
       "cat": "tech",
