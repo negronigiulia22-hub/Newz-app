@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-01T15:13:52.701Z",
+  "generatedAt": "2026-12-02T15:01:27.341Z",
   "items": [
+    {
+      "cat": "politica",
+      "title": "Per votare da fuori sede alle politiche bisogna fare richiesta entro fine mese",
+      "summary": "Che requisiti servono e come si fa domanda",
+      "fullSummary": "Che requisiti servono e come si fa domanda",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/02/voto-fuori-sede-elezioni-2027/"
+    },
     {
       "cat": "politica",
       "title": "La vittoria di Vox in Spagna è molto importante per Giorgia Meloni",
@@ -26,44 +34,60 @@
       "url": "https://www.ilpost.it/2026/11/29/emilia-romagna-fondi-sanita-legge-di-bilancio-2027/"
     },
     {
-      "cat": "politica",
-      "title": "Il governo non può davvero opporsi all&#8217;aumento dello stipendio dei magistrati",
-      "summary": "Meloni continua a dire che non firmerà il decreto per dare ai magistrati arretrati per un miliardo di euro, ma è solo politica",
-      "fullSummary": "Meloni continua a dire che non firmerà il decreto per dare ai magistrati arretrati per un miliardo di euro, ma è solo politica",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/11/28/governo-aumento-stipendio-magistrati-meloni-non-firma-decreto-nordio-rate/"
-    },
-    {
       "cat": "mondo",
-      "title": "La Cina ha prorogato la possibilità di entrare senza visto ai cittadini di 49 paesi, tra cui l&#8217;Italia",
+      "title": "In Mali per la prima volta due uomini sono stati condannati a un anno di carcere perché erano omosessuali",
       "summary": "",
-      "fullSummary": "La Cina ha prorogato la possibilità di entrare senza visto ai cittadini di 49 paesi, tra cui l&#8217;Italia",
+      "fullSummary": "In Mali per la prima volta due uomini sono stati condannati a un anno di carcere perché erano omosessuali",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/01/cina-proroga-turisti-senza-visto/"
+      "url": "https://www.ilpost.it/2026/12/02/mali-uomini-condannati-carcere-omosessualita/"
     },
     {
       "cat": "mondo",
-      "title": "Kyiv ha chiuso tutti i suoi ponti per alcune ore durante un raro attacco diurno della Russia",
+      "title": "In Germania due persone sono state accusate di spionaggio a favore della Russia e di aver preparato un attentato",
       "summary": "",
-      "fullSummary": "Kyiv ha chiuso tutti i suoi ponti per alcune ore durante un raro attacco diurno della Russia",
+      "fullSummary": "In Germania due persone sono state accusate di spionaggio a favore della Russia e di aver preparato un attentato",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/01/kyiv-chiusura-ponti-dnipro/"
+      "url": "https://www.ilpost.it/2026/12/02/germania-spionaggio-attentato-russia/"
     },
     {
       "cat": "mondo",
-      "title": "Alcuni coloni israeliani hanno attaccato tre chiese in Cisgiordania",
-      "summary": "Nella notte tra lunedì e martedì tra le altre cose hanno imbrattato pareti e dato fuoco a una macchina",
-      "fullSummary": "Nella notte tra lunedì e martedì tra le altre cose hanno imbrattato pareti e dato fuoco a una macchina",
+      "title": "Gadi Eisenkot c&#8217;è quasi",
+      "summary": "In Israele il leader dell'opposizione a Netanyahu dice di avere trovato l'accordo per un nuovo governo, che probabilmente sarà di minoranza",
+      "fullSummary": "In Israele il leader dell'opposizione a Netanyahu dice di avere trovato l'accordo per un nuovo governo, che probabilmente sarà di minoranza",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/01/coloni-israeliani-attacco-chiese-cisgiordania/"
+      "url": "https://www.ilpost.it/2026/12/02/eisenkot-formazione-governo-israele/"
     },
     {
       "cat": "mondo",
-      "title": "C&#8217;era una volta Podemos",
-      "summary": "In 10 anni il partito di sinistra antisistema ha cambiato la politica spagnola, ma alle ultime elezioni ha preso meno dell'1 per cento: come…",
-      "fullSummary": "In 10 anni il partito di sinistra antisistema ha cambiato la politica spagnola, ma alle ultime elezioni ha preso meno dell'1 per cento: come?",
+      "title": "Bougainville, regione autonoma della Papua Nuova Guinea, non diventerà un nuovo stato indipendente, almeno per ora",
+      "summary": "",
+      "fullSummary": "Bougainville, regione autonoma della Papua Nuova Guinea, non diventerà un nuovo stato indipendente, almeno per ora",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/01/fine-podemos-spagna/"
+      "url": "https://www.ilpost.it/2026/12/02/papua-nuova-guinea-indipendenza-bougainville/"
+    },
+    {
+      "cat": "sport",
+      "title": "L&#8217;Italia ha battuto la Finlandia nell&#8217;andata dello spareggio per qualificarsi per i Mondiali femminili di calcio",
+      "summary": "",
+      "fullSummary": "L&#8217;Italia ha battuto la Finlandia nell&#8217;andata dello spareggio per qualificarsi per i Mondiali femminili di calcio",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/01/italia-batte-finlandia-qualificazioni-mondiali-calcio-femminile/"
+    },
+    {
+      "cat": "sport",
+      "title": "Anche quest&#8217;anno i vestiti di alcuni ciclisti professionisti sono rimasti indietro",
+      "summary": "Perché si stanno già allenando con le loro nuove squadre, ma i loro contratti con quelle vecchie non sono ancora scaduti",
+      "fullSummary": "Perché si stanno già allenando con le loro nuove squadre, ma i loro contratti con quelle vecchie non sono ancora scaduti",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/01/ciclismo-cambiare-squadra-sponsor-remco-evenepoel/"
+    },
+    {
+      "cat": "sport",
+      "title": "Andare o no ai Mondiali di calcio cambia parecchio per l&#8217;Italia femminile",
+      "summary": "Le farebbe guadagnare soldi e visibilità, ma prima c'è da superare lo spareggio contro la Finlandia",
+      "fullSummary": "Le farebbe guadagnare soldi e visibilità, ma prima c'è da superare lo spareggio contro la Finlandia",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/01/italia-femminile-mondiali-calcio-2027-qualificazione-andata-finlandia/"
     },
     {
       "cat": "sport",
@@ -74,28 +98,12 @@
       "url": "https://www.ilpost.it/2026/12/01/milan-nomina-dirigente-tedesco-markus-krosche-ceo-of-football/"
     },
     {
-      "cat": "sport",
-      "title": "Un&#8217;intera giornata di Serie A senza gol di calciatori italiani",
-      "summary": "Non era mai successo",
-      "fullSummary": "Non era mai successo",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/01/serie-a-zero-gol-italiani-prima-volta/"
-    },
-    {
-      "cat": "sport",
-      "title": "E ora che farà la Ducati?",
-      "summary": "Per la prima volta dal 2020 non è stata la migliore scuderia di MotoGP, e dopo il ritiro di Marc Márquez è all'improvviso senza il suo pilot…",
-      "fullSummary": "Per la prima volta dal 2020 non è stata la migliore scuderia di MotoGP, e dopo il ritiro di Marc Márquez è all'improvviso senza il suo pilota migliore",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/11/30/ducati-sostituto-marc-marquez-motogp-2027/"
-    },
-    {
-      "cat": "sport",
-      "title": "La piccola squadra svedese che ha vinto il campionato che aveva quasi perso",
-      "summary": "È la vittoria più importante della sua storia, iniziata 119 anni fa quando decisero di chiamarla come una stella",
-      "fullSummary": "È la vittoria più importante della sua storia, iniziata 119 anni fa quando decisero di chiamarla come una stella",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/11/30/sirius-campionato-svedese-allsvenskan-calcio/"
+      "cat": "scienza",
+      "title": "Quanti anni hanno davvero i tuoi organi?",
+      "summary": "Dal cuore al fegato fino alle ovaie, ogni parte del corpo ha un proprio orologio biologico. Una persona su cinque ha organi che invecchiano …",
+      "fullSummary": "Dal cuore al fegato fino alle ovaie, ogni parte del corpo ha un proprio orologio biologico. Una persona su cinque ha organi che invecchiano troppo in fretta, accelerando il declino degli altri.",
+      "source": "Focus.it",
+      "url": "https://www.focus.it/scienza/salute/quanti-anni-hanno-i-tuoi-organi-non-invecchiano-tutti-insieme-ecco-come-scoprire-la-loro-vera-eta"
     },
     {
       "cat": "scienza",
@@ -122,12 +130,12 @@
       "url": "https://www.focus.it/scienza/scienze/lenzuola-e-batteri-non-conta-solo-quanto-spesso-facciamo-il-cambio"
     },
     {
-      "cat": "scienza",
-      "title": "Il problema del Daraxonrasib gratis nel Lazio",
-      "summary": "Il Daraxonrasib per il tumore al pancreas metastatico raddoppia la sopravvivenza, ma costa fino a 40mila euro al mese. Perch&amp;eacute; la …",
-      "fullSummary": "Il Daraxonrasib per il tumore al pancreas metastatico raddoppia la sopravvivenza, ma costa fino a 40mila euro al mese. Perch&amp;eacute; la corsa delle Regioni frena Aifa.",
+      "cat": "storia",
+      "title": "Le parole inventate dal fascismo che usiamo ancora",
+      "summary": "Tra leggi, propaganda e una commissione dedicata, il fascismo prov&amp;ograve; a ripulire l&#039;italiano da ogni influenza straniera, ma qu…",
+      "fullSummary": "Tra leggi, propaganda e una commissione dedicata, il fascismo prov&amp;ograve; a ripulire l&#039;italiano da ogni influenza straniera, ma qualcosa &amp;egrave; rimasto nel nostro vocabolario...",
       "source": "Focus.it",
-      "url": "https://www.focus.it/scienza/salute/tumore-del-pancreas-il-daraxonrasib-gratis-nel-lazio-e-un-problema"
+      "url": "https://www.focus.it/cultura/storia/bevanda-arlecchino-al-posto-di-cocktail-e-guidoslitta-per-bob-la-guerra-del-fascismo-alle-parole-straniere-e-cosa-ne-resta"
     },
     {
       "cat": "storia",
@@ -152,14 +160,6 @@
       "fullSummary": "In Danimarca oltre 5.000 anni fa alcuni recipienti deposti nelle tombe contenevano forse prodotti lattiero-caseari fermentati, e non bevande alcoliche.",
       "source": "Focus.it",
       "url": "https://www.focus.it/cultura/storia/5-300-anni-fa-in-danimarca-i-defunti-brindavano-col-latte"
-    },
-    {
-      "cat": "storia",
-      "title": "Il treno che gira in tondo per salire",
-      "summary": "&lt;p&gt;Tra Berg&amp;uuml;n e Preda il binario dell&#039;Albula &amp;egrave; lungo quasi il doppio della distanza in linea d&#039;aria. Col…",
-      "fullSummary": "&lt;p&gt;Tra Berg&amp;uuml;n e Preda il binario dell&#039;Albula &amp;egrave; lungo quasi il doppio della distanza in linea d&#039;aria. Colpa dell&#039;attrito tra ruota e rotaia, che in salita ha limiti precisi.&lt;/p&gt;",
-      "source": "Focus.it",
-      "url": "https://www.focus.it/cultura/curiosita/treno-gira-in-tondo-per-salire-ferrovia-retica"
     },
     {
       "cat": "tech",
