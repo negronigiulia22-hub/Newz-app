@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-07T02:35:35.879Z",
+  "generatedAt": "2026-12-07T12:57:42.854Z",
   "items": [
+    {
+      "cat": "politica",
+      "title": "Il governo dice che i fondi per la sanità sono aumentati: non proprio",
+      "summary": "In termini assoluti sì, ma se guardiamo meglio ai numeri le cose cambiano",
+      "fullSummary": "In termini assoluti sì, ma se guardiamo meglio ai numeri le cose cambiano",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/07/fondo-sanitario-nazionale-schillaci-regioni-proteste/"
+    },
     {
       "cat": "politica",
       "title": "Gaetano Manfredi si ricandiderà come sindaco di Napoli",
@@ -21,81 +29,81 @@
       "cat": "politica",
       "title": "Giorgia Meloni e Marine Le Pen, amiche quando serve",
       "summary": "C'è un motivo se la leader dell'estrema destra francese andrà solo ora per la prima volta alla festa di Fratelli d'Italia: c'entrano Putin, …",
-      "fullSummary": "Secondo l'articolo, la partecipazione di Marine Le Pen alla manifestazione romana di Atreju segna una nuova tappa nei rapporti, storicamente mutevoli, tra la leader francese e Giorgia Meloni. Come evidenziato dall'eurodeputata Marion Maréchal, l'incontro rappresenta un primo passo verso un'intesa bilaterale in vista delle scadenze elettorali del 2027.\n\nIl legame tra i due movimenti ha origini storiche: nel 1972 Jean-Marie Le Pen fondò il Front National prendendo a modello il Movimento Sociale Italiano, progenitore di Fratelli d'Italia. Negli anni successivi, Meloni ha spesso manifestato stima per la determinazione della leader francese contro l'establishment, sostenendola apertamente alle presidenziali del 2017 e sfruttando quella sponda ideale anche per mettere sotto pressione l'alleato Matteo Salvini.\n\nTuttavia, tra il 2021 e il 2022, l'avvicinamento di Meloni alla guida del governo italiano ha imposto una virata istituzionale e una presa di distanza dalle posizioni più radicali. Il punto di rottura più evidente si è verificato con l'invasione russa dell'Ucraina: mentre la presidente di Fratelli d'Italia si è schierata subito a favore di Volodymyr Zelensky per rassicurare i partner internazionali, Le Pen è rimasta legata a posizioni di vicinanza a Vladimir Putin, dal quale il suo partito aveva ottenuto finanziamenti.\n\nNegli ultimi tempi, diversi osservatori francesi hanno parlato di una «melonizzazione» di Le Pen, caratterizzata da una progressiva moderazione, da un cauto distacco dalle posizioni filorusse e da incontri diplomatici con rappresentanti ucraini. \n\nIn tale contesto, l'invito a Roma soddisfa un'esigenza politica per Meloni. Rispondendo alle critiche provenienti dall'area di destra, come quelle di Roberto Vannacci su un presunto ammorbidimento governativo, Meloni intende ravvivare la propria immagine anti-establishment e proporsi come punto di riferimento strategico per i partiti sovranisti europei che mirano a raggiungere e mantenere il potere istituzionale.",
+      "fullSummary": "C'è un motivo se la leader dell'estrema destra francese andrà solo ora per la prima volta alla festa di Fratelli d'Italia: c'entrano Putin, Salvini e pure Draghi",
       "source": "Il Post",
       "url": "https://www.ilpost.it/2026/12/04/meloni-le-pen-atreju/"
     },
     {
-      "cat": "politica",
-      "title": "Come funzionerebbe il condono proposto dal governo",
-      "summary": "L'idea è di smaltire milioni di pratiche arretrate lasciate dai condoni precedenti con il sistema del silenzio-assenso, che ha qualche risch…",
-      "fullSummary": "L'idea è di smaltire milioni di pratiche arretrate lasciate dai condoni precedenti con il sistema del silenzio-assenso, che ha qualche rischio",
+      "cat": "mondo",
+      "title": "Gli ucraini in Polonia non se la passano più così bene",
+      "summary": "Sono quasi 900mila e alcuni stanno iniziando ad andarsene, ora che la politica sta diventando più insofferente",
+      "fullSummary": "Sono quasi 900mila e alcuni stanno iniziando ad andarsene, ora che la politica sta diventando più insofferente",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/04/governo-accordo-condono-silenzio-assenso-legge-di-bilancio-2027/"
+      "url": "https://www.ilpost.it/2026/12/07/problemi-rifugiati-ucraini-polonia/"
     },
     {
       "cat": "mondo",
-      "title": "In Venezuela la leader dell&#8217;opposizione María Corina Machado è stata attaccata da sostenitori del regime a un evento",
+      "title": "Il presidente del Gambia, Adama Barrow, è stato rieletto per un terzo mandato",
       "summary": "",
-      "fullSummary": "In Venezuela la leader dell&#8217;opposizione María Corina Machado è stata attaccata da sostenitori del regime a un evento",
+      "fullSummary": "Il presidente del Gambia, Adama Barrow, è stato rieletto per un terzo mandato",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/06/venezuela-machado-attaccata-sostenitori-rodriguez/"
+      "url": "https://www.ilpost.it/2026/12/07/gambia-elezioni-presidenziali-vittoria-adama-barrow/"
     },
     {
       "cat": "mondo",
-      "title": "L’autore della strage di Fort Hood è stato fucilato",
-      "summary": "È l'esecuzione che il dipartimento della Difesa statunitense voleva trasmettere in streaming",
-      "fullSummary": "È l'esecuzione che il dipartimento della Difesa statunitense voleva trasmettere in streaming",
+      "title": "Ora Gadi Eisenkot ha sette giorni per ottenere la fiducia",
+      "summary": "Il capo dell'opposizione in Israele ha annunciato che la sua coalizione è pronta per governare, ma molte cose ancora traballano",
+      "fullSummary": "Il capo dell'opposizione in Israele ha annunciato che la sua coalizione è pronta per governare, ma molte cose ancora traballano",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/05/fucilazione-nidal-hasan-fort-hood/"
+      "url": "https://www.ilpost.it/2026/12/07/eisenkot-israele-governo-coalizione/"
     },
     {
       "cat": "mondo",
-      "title": "La Russia si sta prendendo anche le case dell&#8217;Ucraina occupata",
-      "summary": "Sta espropriando decine di migliaia di immobili per darli a persone russe, nel tentativo di rendere irreversibile l'annessione",
-      "fullSummary": "Sta espropriando decine di migliaia di immobili per darli a persone russe, nel tentativo di rendere irreversibile l'annessione",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/05/russia-espropri-case-ucraina-occupata/"
-    },
-    {
-      "cat": "mondo",
-      "title": "Il Gambia ha un metodo di voto tutto suo",
-      "summary": "Sabato ci sono state le presidenziali, e come sempre gli elettori hanno usato le biglie al posto delle schede elettorali",
-      "fullSummary": "Sabato ci sono state le presidenziali, e come sempre gli elettori hanno usato le biglie al posto delle schede elettorali",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/05/voto-gambia-biglie/"
-    },
-    {
-      "cat": "sport",
-      "title": "L&#8217;Italia andrà ai Mondiali femminili di calcio",
-      "summary": "Ha battuto 2-0 la Finlandia nel ritorno dello spareggio, dopo l'1-0 dell'andata",
-      "fullSummary": "Ha battuto 2-0 la Finlandia nel ritorno dello spareggio, dopo l'1-0 dell'andata",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/05/italia-femminile-mondiali-calcio/"
-    },
-    {
-      "cat": "sport",
-      "title": "I tifosi del Manchester United hanno bloccato il bus della squadra per protesta ritardando l’inizio di una partita di campionato",
+      "title": "Il jet militare caduto nello stretto di Hormuz era stato colpito per sbaglio da un altro aereo statunitense",
       "summary": "",
-      "fullSummary": "L’inizio della partita valevole per il campionato inglese di calcio tra il Manchester United e il Coventry City, originariamente programmata per le ore 16 presso lo stadio Old Trafford di Manchester, è stato posticipato a causa dell'intervento di alcuni tifosi. Un gruppo di sostenitori del Manchester United si è infatti riunito in segno di protesta e ha impedito all’autobus della propria squadra di uscire dal centro sportivo in cui si svolgono gli allenamenti. Successivamente, dopo questo blocco iniziale, l’autobus è riuscito comunque a partire e ha finalmente raggiunto lo stadio; a causa del ritardo accumulato, l’orario ufficiale per l'inizio della partita è stato quindi posticipato alle 17:35, facendo riferimento all'ora italiana.\n\nQuesto episodio di aperta contestazione si inserisce all'interno di una situazione societaria e sportiva molto complicata. Il Manchester United è storicamente riconosciuto come una delle squadre di calcio inglesi più famose e vincenti, ma si trova ad affrontare una fase di crisi che prosegue ormai da diversi anni. Nel corso dell'annata attuale le cose stanno andando ancora peggio per il club: dopo aver giocato un totale di 13 partite, la squadra occupa la penultima posizione della classifica nella Premier League, che rappresenta il principale campionato nazionale di calcio. Nel complesso, la formazione ha vinto una sola partita su 13 disputate, segnando così il suo peggior avvio di stagione da quarant’anni a questa parte.\n\nNel tentativo di cambiare la situazione e risolvere le difficoltà, la società del Manchester United ha di recente cambiato l’allenatore della squadra, decidendo di puntare su una figura molto esperta come l’argentino Mauricio Pochettino. Nonostante il suo arrivo in panchina, però, il rendimento sul campo non ha mostrato miglioramenti: da quando è arrivato Pochettino, infatti, la squadra ha perso tre partite, ne ha pareggiata un'altra e non è ancora riuscita a vincere alcuna gara.",
+      "fullSummary": "Il jet militare caduto nello stretto di Hormuz era stato colpito per sbaglio da un altro aereo statunitense",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/05/calcio-manchester-united-partita-ritardo-proteste-tifosi/"
+      "url": "https://www.ilpost.it/2026/12/06/jet-militare-caduto-stretto-di-hormuz-fuoco-amico/"
     },
     {
       "cat": "sport",
-      "title": "Uno stadio da Premier League nella quinta serie italiana",
-      "summary": "Quello del Taranto, appena rifatto: ancora non si sa chi lo gestirà, ma intanto l'Italia ci ha giocato lo spareggio per i Mondiali femminili…",
-      "fullSummary": "Quello del Taranto, appena rifatto: ancora non si sa chi lo gestirà, ma intanto l'Italia ci ha giocato lo spareggio per i Mondiali femminili di calcio",
+      "title": "Quattro squadre in tre punti",
+      "summary": "Dopo 14 giornate di Serie A è però chiaro che tra le squadre in testa non ce n’è ancora una nettamente superiore alle altre",
+      "fullSummary": "Dopo 14 giornate di Serie A è però chiaro che tra le squadre in testa non ce n’è ancora una nettamente superiore alle altre",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/05/stadio-nuovo-taranto-iacovone-italia-finlandia/"
+      "url": "https://www.ilpost.it/2026/12/07/serie-a-combattuta-inter-roma-lazio-milan-como-chi-e-la-favorita/"
     },
     {
       "cat": "sport",
-      "title": "La partita di calcio che &#8220;legalizzò&#8221; la bandiera dei Paesi Baschi",
-      "summary": "Cinquant'anni fa i capitani di Real Sociedad e Athletic Bilbao entrarono in campo reggendola, quando ancora era vietata dalle leggi franchis…",
-      "fullSummary": "Il 5 dicembre 1976, durante la transizione democratica spagnola successiva alla morte di Francisco Franco, la partita di calcio tra Real Sociedad e Athletic Bilbao segnò una tappa fondamentale per il riconoscimento dell'ikurriña, la bandiera dei Paesi Baschi. All'epoca il vessillo era ancora vietato dalle leggi repressive del regime franchista, che lo considerava un simbolo separatista associato anche all'ETA, benché fosse stato adottato dal governo basco in esilio e condiviso dall'opposizione democratica.\n\nL'iniziativa nacque da José Antonio de la Hoz Uranga, terzino della Real Sociedad non convocato per l'incontro. De la Hoz fece cucire la bandiera alla sorella, la trasportò eludendo un posto di blocco della polizia nascondendola nella ruota di scorta della propria auto e la fece recapitare negli spogliatoi dello stadio di Atocha a San Sebastián. Poco prima dell'inizio, ottenne il consenso della squadra avversaria tramite il capitano dell'Athletic Bilbao, José Ángel Iribar. Nascosta nella borsa di un massaggiatore per superare la sorveglianza delle forze dell'ordine nel tunnel, la bandiera fu infine esibita sul terreno di gioco dai due capitani, Iribar e Inaxio Kortabarría, affiancati dallo stesso de la Hoz.\n\nIl gesto provocò un'enorme ovazione e commozione tra i trentamila spettatori presenti. Gli agenti di polizia preferirono non intervenire né arrestare i calciatori per evitare ripercussioni negative sull'immagine internazionale della Spagna, impegnata in un momento politico precario. La partita si concluse con la vittoria della Real Sociedad per 5-0, unico aspetto ampiamente trattato dai giornali a causa della censura allora vigente. L'episodio dimostrò tuttavia l'ormai insostenibile rigidità del governo centrale: il 19 gennaio 1977, a meno di due mesi da quello storico derby, l'ikurriña venne legalizzata ufficialmente.",
+      "title": "Le avversarie dell’Italia nelle qualificazioni per gli Europei di calcio del 2028",
+      "summary": "Tra le altre ci sarà la Bosnia Erzegovina, che aveva eliminato la Nazionale nelle qualificazioni per i Mondiali",
+      "fullSummary": "Tra le altre ci sarà la Bosnia Erzegovina, che aveva eliminato la Nazionale nelle qualificazioni per i Mondiali",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/05/50-anni-derby-bandiera-paesi-baschi/"
+      "url": "https://www.ilpost.it/2026/12/06/sorteggi-qualificazioni-europei-2028/"
+    },
+    {
+      "cat": "sport",
+      "title": "Max Verstappen ha vinto il Gran Premio di Abu Dhabi",
+      "summary": "Era l'ultima gara di questo Mondiale di Formula 1, ed è finita in modo spettacolare",
+      "fullSummary": "Era l'ultima gara di questo Mondiale di Formula 1, ed è finita in modo spettacolare",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/06/max-verstappen-gp-abu-dhabi-formula-1/"
+    },
+    {
+      "cat": "sport",
+      "title": "Ai Mondiali di nuoto in vasca corta sono stati superati 32 record del mondo: è un record",
+      "summary": "",
+      "fullSummary": "Ai Mondiali di nuoto in vasca corta sono stati superati 32 record del mondo: è un record",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/06/mondiali-nuoto-vasca-corta-32-record-mondo/"
+    },
+    {
+      "cat": "scienza",
+      "title": "Perché il cuore adulto non si autoripara?",
+      "summary": "Una funzione fondamentale del cuore impedisce meccanismi di autorigenerazione in caso di danno cellulare.",
+      "fullSummary": "Una funzione fondamentale del cuore impedisce meccanismi di autorigenerazione in caso di danno cellulare.",
+      "source": "Focus.it",
+      "url": "https://www.focus.it/scienza/salute/perche-il-cuore-adulto-non-si-autoripara"
     },
     {
       "cat": "scienza",
@@ -122,12 +130,12 @@
       "url": "https://www.focus.it/scienza/salute/un-energy-drink-alza-la-pressione-per-ore-in-bambini-e-ragazzi"
     },
     {
-      "cat": "scienza",
-      "title": "L&#039;incidente al centro di ricerca nucleare russo",
-      "summary": "Cinque morti in un incendio nel centro di ricerca nucleare russo di Sarov. Gli esperti di SIMA spiegano quali sono i rischi per la salute e …",
-      "fullSummary": "Cinque morti in un incendio nel centro di ricerca nucleare russo di Sarov. Gli esperti di SIMA spiegano quali sono i rischi per la salute e perch&amp;eacute; al momento non c&#039;&amp;egrave; motivo di allarme in Italia.",
+      "cat": "storia",
+      "title": "Quando è nato il Sistema sanitario in Italia?",
+      "summary": "Ripercorriamo le tappe che hanno portato alla nascita del Sistema sanitario nazionale: dalle Congregazioni di carit&amp;agrave; napoleoniche…",
+      "fullSummary": "Ripercorriamo le tappe che hanno portato alla nascita del Sistema sanitario nazionale: dalle Congregazioni di carit&amp;agrave; napoleoniche ai medici condotti di fine Ottocento, passando per il caos delle casse mutue fino alla storica riforma firmata da Tina Anselmi nel 1978.",
       "source": "Focus.it",
-      "url": "https://www.focus.it/scienza/scienze/incendio-nel-centro-nucleare-russo-di-sarov-ci-sono-rischi-per-l-italia-cosa-sappiamo-sulle-radiazioni"
+      "url": "https://www.focus.it/cultura/storia/dalla-mutua-alle-case-di-comunita-come-sta-cambiando-sistema-sanitario-nazionale-come-ci-siamo-arrivati"
     },
     {
       "cat": "storia",
@@ -152,14 +160,6 @@
       "fullSummary": "Una scansione laser sui fori lasciati da antiche lettere in bronzo al Colosseo propone una nuova ipotesi sulla dedica perduta: potrebbe celebrare i lavori di rinnovamento voluti da Domiziano.",
       "source": "Focus.it",
       "url": "https://www.focus.it/cultura/storia/iscrizione-fantasma-colosseo-forse-tributo-domiziano"
-    },
-    {
-      "cat": "storia",
-      "title": "Panettone: il dolce impossibile",
-      "summary": "&amp;Egrave; considerato l&#039;Everest della pasticceria, eppure una sola linea industriale ne sforna 70mila al giorno. Siamo entrati in fa…",
-      "fullSummary": "&amp;Egrave; considerato l&#039;Everest della pasticceria, eppure una sola linea industriale ne sforna 70mila al giorno. Siamo entrati in fabbrica per scoprire come nasce un panettone.",
-      "source": "Focus.it",
-      "url": "https://www.focus.it/cultura/curiosita/panettone-il-dolce-impossibile"
     },
     {
       "cat": "tech",
