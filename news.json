@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T12:57:42.854Z",
+  "generatedAt": "2026-12-08T04:09:19.395Z",
   "items": [
     {
       "cat": "politica",
-      "title": "Il governo dice che i fondi per la sanità sono aumentati: non proprio",
-      "summary": "In termini assoluti sì, ma se guardiamo meglio ai numeri le cose cambiano",
-      "fullSummary": "In termini assoluti sì, ma se guardiamo meglio ai numeri le cose cambiano",
+      "title": "Il governo continua a dire di aver aumentato i fondi per la sanità: è vero?",
+      "summary": "In termini assoluti sì, ma se guardiamo meglio i numeri le cose cambiano",
+      "fullSummary": "In termini assoluti sì, ma se guardiamo meglio i numeri le cose cambiano",
       "source": "Il Post",
       "url": "https://www.ilpost.it/2026/12/07/fondo-sanitario-nazionale-schillaci-regioni-proteste/"
     },
@@ -35,6 +35,22 @@
     },
     {
       "cat": "mondo",
+      "title": "La Corea del Nord ha chiesto alla popolazione di contribuire a finanziare la costruzione di navi da guerra",
+      "summary": "",
+      "fullSummary": "La Corea del Nord ha chiesto alla popolazione di contribuire a finanziare la costruzione di navi da guerra",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/07/corea-nord-finanziamento-collettivo-navi-da-guerra/"
+    },
+    {
+      "cat": "mondo",
+      "title": "AfD è molto vicina al governo in Sassonia-Anhalt",
+      "summary": "Dopo mesi di trattative l'estrema destra potrebbe ottenere i voti di alcuni ribelli del partito di Merz: sarebbe un'umiliazione per il cance…",
+      "fullSummary": "Dopo mesi di trattative l'estrema destra potrebbe ottenere i voti di alcuni ribelli del partito di Merz: sarebbe un'umiliazione per il cancelliere tedesco",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/07/sassonia-anhalt-afd-governo-cdu/"
+    },
+    {
+      "cat": "mondo",
       "title": "Gli ucraini in Polonia non se la passano più così bene",
       "summary": "Sono quasi 900mila e alcuni stanno iniziando ad andarsene, ora che la politica sta diventando più insofferente",
       "fullSummary": "Sono quasi 900mila e alcuni stanno iniziando ad andarsene, ora che la politica sta diventando più insofferente",
@@ -50,20 +66,12 @@
       "url": "https://www.ilpost.it/2026/12/07/gambia-elezioni-presidenziali-vittoria-adama-barrow/"
     },
     {
-      "cat": "mondo",
-      "title": "Ora Gadi Eisenkot ha sette giorni per ottenere la fiducia",
-      "summary": "Il capo dell'opposizione in Israele ha annunciato che la sua coalizione è pronta per governare, ma molte cose ancora traballano",
-      "fullSummary": "Il capo dell'opposizione in Israele ha annunciato che la sua coalizione è pronta per governare, ma molte cose ancora traballano",
+      "cat": "sport",
+      "title": "Per cosa è stato condannato il Manchester City",
+      "summary": "È stata pubblicata la sentenza integrale sulle sue irregolarità finanziarie: il nome dell'allenatore dell’Italia Roberto Mancini è citato 32…",
+      "fullSummary": "È stata pubblicata la sentenza integrale sulle sue irregolarità finanziarie: il nome dell'allenatore dell’Italia Roberto Mancini è citato 325 volte",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/07/eisenkot-israele-governo-coalizione/"
-    },
-    {
-      "cat": "mondo",
-      "title": "Il jet militare caduto nello stretto di Hormuz era stato colpito per sbaglio da un altro aereo statunitense",
-      "summary": "",
-      "fullSummary": "Il jet militare caduto nello stretto di Hormuz era stato colpito per sbaglio da un altro aereo statunitense",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/06/jet-militare-caduto-stretto-di-hormuz-fuoco-amico/"
+      "url": "https://www.ilpost.it/2026/12/07/manchester-city-documento-accuse-premier-league-cosa-centra-mancini/"
     },
     {
       "cat": "sport",
@@ -88,14 +96,6 @@
       "fullSummary": "Era l'ultima gara di questo Mondiale di Formula 1, ed è finita in modo spettacolare",
       "source": "Il Post",
       "url": "https://www.ilpost.it/2026/12/06/max-verstappen-gp-abu-dhabi-formula-1/"
-    },
-    {
-      "cat": "sport",
-      "title": "Ai Mondiali di nuoto in vasca corta sono stati superati 32 record del mondo: è un record",
-      "summary": "",
-      "fullSummary": "Ai Mondiali di nuoto in vasca corta sono stati superati 32 record del mondo: è un record",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/06/mondiali-nuoto-vasca-corta-32-record-mondo/"
     },
     {
       "cat": "scienza",
