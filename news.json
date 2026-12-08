@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:09:19.395Z",
+  "generatedAt": "2026-12-08T18:17:57.497Z",
   "items": [
     {
       "cat": "politica",
@@ -35,35 +35,59 @@
     },
     {
       "cat": "mondo",
-      "title": "La Corea del Nord ha chiesto alla popolazione di contribuire a finanziare la costruzione di navi da guerra",
+      "title": "Alexandria Ocasio-Cortez si candiderà al Senato",
+      "summary": "È probabile quindi che la deputata statunitense di sinistra non si candiderà alla presidenza nel 2028",
+      "fullSummary": "È probabile quindi che la deputata statunitense di sinistra non si candiderà alla presidenza nel 2028",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/08/alexandria-ocasio-cortez-candidata-senato/"
+    },
+    {
+      "cat": "mondo",
+      "title": "Il regime di Putin si sta prendendo le aziende private",
+      "summary": "Con accuse pretestuose di corruzione e altri strumenti legali sta confiscando beni per decine di miliardi di euro, ma l’obiettivo non sono s…",
+      "fullSummary": "Con accuse pretestuose di corruzione e altri strumenti legali sta confiscando beni per decine di miliardi di euro, ma l’obiettivo non sono solo i soldi",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/08/putin-aziende-private-russia/"
+    },
+    {
+      "cat": "mondo",
+      "title": "È cominciata una nuova fase di ricerca del relitto del volo MH370",
       "summary": "",
-      "fullSummary": "La Corea del Nord ha chiesto alla popolazione di contribuire a finanziare la costruzione di navi da guerra",
+      "fullSummary": "È cominciata una nuova fase di ricerca del relitto del volo MH370",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/07/corea-nord-finanziamento-collettivo-navi-da-guerra/"
+      "url": "https://www.ilpost.it/2026/12/08/nuove-ricerche-mh370/"
     },
     {
       "cat": "mondo",
-      "title": "AfD è molto vicina al governo in Sassonia-Anhalt",
-      "summary": "Dopo mesi di trattative l'estrema destra potrebbe ottenere i voti di alcuni ribelli del partito di Merz: sarebbe un'umiliazione per il cance…",
-      "fullSummary": "Dopo mesi di trattative l'estrema destra potrebbe ottenere i voti di alcuni ribelli del partito di Merz: sarebbe un'umiliazione per il cancelliere tedesco",
+      "title": "Una donna è evasa da un carcere in Belgio fingendosi sua figlia 15enne",
+      "summary": "Jessica Lancini, condannata per l'omicidio dell'ex marito, si è scambiata i vestiti durante una visita e ora è latitante",
+      "fullSummary": "Jessica Lancini, condannata per l'omicidio dell'ex marito, si è scambiata i vestiti durante una visita e ora è latitante",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/07/sassonia-anhalt-afd-governo-cdu/"
+      "url": "https://www.ilpost.it/2026/12/08/evasione-belgio-jessica-lancini-condannata-omicidio/"
     },
     {
-      "cat": "mondo",
-      "title": "Gli ucraini in Polonia non se la passano più così bene",
-      "summary": "Sono quasi 900mila e alcuni stanno iniziando ad andarsene, ora che la politica sta diventando più insofferente",
-      "fullSummary": "Sono quasi 900mila e alcuni stanno iniziando ad andarsene, ora che la politica sta diventando più insofferente",
+      "cat": "sport",
+      "title": "Un’Italia molto italiana ha battuto il Brasile ai Mondiali di calcio",
+      "summary": "La nazionale maschile Under 17 ha vinto ai rigori dopo una partita molto difensiva, forse troppo",
+      "fullSummary": "La nazionale maschile Under 17 ha vinto ai rigori dopo una partita molto difensiva, forse troppo",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/07/problemi-rifugiati-ucraini-polonia/"
+      "url": "https://www.ilpost.it/2026/12/08/italia-brasile-mondiali-under-17-catenaccio-crisi-calcio-italiano/"
     },
     {
-      "cat": "mondo",
-      "title": "Il presidente del Gambia, Adama Barrow, è stato rieletto per un terzo mandato",
+      "cat": "sport",
+      "title": "La Pallacanestro Cantù è messa male",
+      "summary": "In questa stagione ha già perso dieci partite su dieci in campionato e ha cambiato tre allenatori",
+      "fullSummary": "In questa stagione ha già perso dieci partite su dieci in campionato e ha cambiato tre allenatori",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/07/pallacanestro-cantu-crisi-problemi-allenatori-serie-a-basket/"
+    },
+    {
+      "cat": "sport",
+      "title": "Adriano Galliani è indagato per falsa fatturazione per il trasferimento del calciatore Gianluca Caprari quando gestiva il Monza",
       "summary": "",
-      "fullSummary": "Il presidente del Gambia, Adama Barrow, è stato rieletto per un terzo mandato",
+      "fullSummary": "Adriano Galliani è indagato per falsa fatturazione per il trasferimento del calciatore Gianluca Caprari quando gestiva il Monza",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/07/gambia-elezioni-presidenziali-vittoria-adama-barrow/"
+      "url": "https://www.ilpost.it/2026/12/07/adriano-galliani-indagato-falsa-fatturazione/"
     },
     {
       "cat": "sport",
@@ -74,28 +98,12 @@
       "url": "https://www.ilpost.it/2026/12/07/manchester-city-documento-accuse-premier-league-cosa-centra-mancini/"
     },
     {
-      "cat": "sport",
-      "title": "Quattro squadre in tre punti",
-      "summary": "Dopo 14 giornate di Serie A è però chiaro che tra le squadre in testa non ce n’è ancora una nettamente superiore alle altre",
-      "fullSummary": "Dopo 14 giornate di Serie A è però chiaro che tra le squadre in testa non ce n’è ancora una nettamente superiore alle altre",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/07/serie-a-combattuta-inter-roma-lazio-milan-como-chi-e-la-favorita/"
-    },
-    {
-      "cat": "sport",
-      "title": "Le avversarie dell’Italia nelle qualificazioni per gli Europei di calcio del 2028",
-      "summary": "Tra le altre ci sarà la Bosnia Erzegovina, che aveva eliminato la Nazionale nelle qualificazioni per i Mondiali",
-      "fullSummary": "Tra le altre ci sarà la Bosnia Erzegovina, che aveva eliminato la Nazionale nelle qualificazioni per i Mondiali",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/06/sorteggi-qualificazioni-europei-2028/"
-    },
-    {
-      "cat": "sport",
-      "title": "Max Verstappen ha vinto il Gran Premio di Abu Dhabi",
-      "summary": "Era l'ultima gara di questo Mondiale di Formula 1, ed è finita in modo spettacolare",
-      "fullSummary": "Era l'ultima gara di questo Mondiale di Formula 1, ed è finita in modo spettacolare",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/06/max-verstappen-gp-abu-dhabi-formula-1/"
+      "cat": "scienza",
+      "title": "Le prime immagini dal telescopio Roman",
+      "summary": "La NASA presenta le prime sette immagini del telescopio spaziale Nancy Grace Roman: dalla Nebulosa della Carena al centro della Via Lattea, …",
+      "fullSummary": "La NASA presenta le prime sette immagini del telescopio spaziale Nancy Grace Roman: dalla Nebulosa della Carena al centro della Via Lattea, tutti i dettagli.",
+      "source": "Focus.it",
+      "url": "https://www.focus.it/scienza/spazio/nancy-grace-roman-space-telescope-prime-sette-immagini-nasa"
     },
     {
       "cat": "scienza",
@@ -117,17 +125,9 @@
       "cat": "scienza",
       "title": "Gaia: due miliardi di stelle e 23 buchi neri",
       "summary": "L&#039;ESA rilascia oltre 400 terabyte di dati: oltre al censimento di migliaia di pianeti giganti, emerge il buco nero pi&amp;ugrave; massi…",
-      "fullSummary": "L&#039;ESA rilascia oltre 400 terabyte di dati: oltre al censimento di migliaia di pianeti giganti, emerge il buco nero pi&amp;ugrave; massiccio mai osservato, pari a 37 volte il Sole. La missione Gaia rivoluziona la mappa della Via Lattea.",
+      "fullSummary": "L'Agenzia Spaziale Europea (ESA) ha reso disponibile il Gaia Data Release 4 (DR4), una vasta raccolta di dati frutto di 66 mesi di osservazioni nell'arco degli undici anni di attività della sonda Gaia. Il dataset, dal peso di oltre 400 terabyte, racchiude 1,5 trilioni di misurazioni riguardanti 2,8 miliardi di oggetti celesti. Al progetto partecipa attivamente l'Agenzia Spaziale Italiana (ASI), che ha curato l'elaborazione e l'archiviazione dei dati presso ALTEC a Torino e lo Space Science Data Center.\n\nTra i risultati più significativi spicca l'individuazione di 23 nuovi buchi neri dormienti, che si aggiungono ai tre precedentemente noti. Tali corpi oscuri, non emettendo radiazione diretta poiché privi di materia da consumare, sono stati scovati analizzando le oscillazioni gravitazionali indotte sulle loro stelle compagne. Tutti i nuovi buchi neri superano le cinque masse solari. Tra essi figurano sia il più massiccio finora osservato tra quelli dormienti, pari a 37 masse solari, sia il più vicino alla Terra, situato a circa 650 anni luce e legato a una nana bianca.\n\nDR4 fornisce inoltre un censimento di migliaia di candidati pianeti giganti temperati, inclusi mondi con due soli e pianeti in fase di formazione. I dati evidenziano anche una sorprendente carenza di nane brune in orbite ravvicinate, fenomeno noto come «deserto delle nane brune».\n\nLanciata nel dicembre 2013 con l'obiettivo iniziale di studiare un miliardo di stelle, Gaia ha superato i traguardi prefissati mappando posizioni, moti e proprietà di quasi due miliardi di stelle. Il rilascio include misure di altissima precisione per oltre 400 milioni di stelle variabili, come le Cefeidi e le RR Lyrae. Tali astri fungono da candele standard fondamentali: misurando il legame tra pulsazione e luminosità, consentono di determinare le distanze cosmiche, mappare la Via Lattea e studiare l'espansione dell'Universo.",
       "source": "Focus.it",
       "url": "https://www.focus.it/scienza/spazio/due-miliardi-di-stelle-23-buchi-neri-e-un-mondo-con-due-soli-ecco-cosa-c-e-nel-nuovo-scrigno-di-gaia"
-    },
-    {
-      "cat": "scienza",
-      "title": "Energy drink e pressione alta in bambini e ragazzi",
-      "summary": "Una revisione di studi indica che una sola dose di caffeina probabilmente alza la pressione di bambini e ragazzi per alcune ore, ma le prove…",
-      "fullSummary": "Una revisione di studi indica che una sola dose di caffeina probabilmente alza la pressione di bambini e ragazzi per alcune ore, ma le prove sono poche e gli studi piccoli.",
-      "source": "Focus.it",
-      "url": "https://www.focus.it/scienza/salute/un-energy-drink-alza-la-pressione-per-ore-in-bambini-e-ragazzi"
     },
     {
       "cat": "storia",
@@ -189,7 +189,7 @@
       "cat": "tech",
       "title": "Cosa sono i MXeni (e perché ci interessa saperlo)",
       "summary": "I MXeni, materiali ultrasottili a strati, sembrano in grado di trattenere e rilasciare idrogeno: un nuovo studio apre la strada a futuri sis…",
-      "fullSummary": "I MXeni, materiali ultrasottili a strati, sembrano in grado di trattenere e rilasciare idrogeno: un nuovo studio apre la strada a futuri sistemi di stoccaggio.",
+      "fullSummary": "Riuscire a stoccare l'idrogeno in modo sicuro, economico e semplice rappresenta una delle sfide centrali della transizione ecologica. Questo gas, se ricavato da fonti rinnovabili, potrebbe infatti sostituire i combustibili fossili in molteplici ambiti, dal settore industriale a quello dei trasporti. In questo contesto si inseriscono i MXeni, materiali bidimensionali ultrasottili scoperti nel 2011 che, stando a uno studio pubblicato su Nature Communications, potrebbero rendere lo stoccaggio dell'idrogeno più rapido, efficiente e sostenibile.\n\nI MXeni sono strutture lamellari caratterizzate da uno spazio di un nanometro tra ogni foglio. Devono il loro nome al grafene, a cui assomigliano e da cui prendono il suffisso \"-ene\", mentre \"M\" indica un metallo di transizione e \"X\" rappresenta carbonio o azoto. Essendo buoni conduttori elettrici e dotati di superfici facilmente modificabili, risultano ottimi candidati per l'accumulo di energia in dispositivi come batterie e supercondensatori.\n\nLa recente ricerca ha dimostrato che le reazioni chimiche innescate in un punto minuscolo di un foglio di MXene si diffondono su gran parte della sua superficie. Durante le prove, gli scienziati hanno versato una goccia di acido solforico diluito in acqua sul materiale: l'acido ha liberato protoni, ovvero ioni di idrogeno, i quali si sono mossi lungo il foglio, probabilmente favoriti dall'acqua, propagando la reazione oltre il punto di contatto.\n\nI test confermano che un singolo strato può trattenere quantità di idrogeno paragonabili a quelle registrate in precedenti sperimentazioni. Studiosi come Kim McKelvey e Nicola Gaston, del MacDiarmid Institute neozelandese, evidenziano che comprendere a fondo tali dinamiche permetterà di realizzare materiali capaci di stoccare energia più velocemente e di perfezionare le tecnologie per l'idrogeno. In futuro si potrà progettare la superficie per immagazzinare e rilasciare più gas; tuttavia, la ricerca è agli albori e richiederà ancora anni per sviluppare sistemi completi.",
       "source": "Focus.it",
       "url": "https://www.focus.it/tecnologia/innovazione/cosa-sono-i-mxeni-e-perche-ci-interessa-saperlo"
     }
