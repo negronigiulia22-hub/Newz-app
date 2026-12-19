@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-19T16:53:18.460Z",
+  "generatedAt": "2026-12-19T21:02:38.138Z",
   "items": [
+    {
+      "cat": "politica",
+      "title": "Anche quest&#8217;anno con la legge di bilancio ci si è ridotti all&#8217;ultimo",
+      "summary": "Una lunga e travagliata discussione in commissione Bilancio alla Camera è durata quasi tutta la notte: va approvato tutto entro fine anno",
+      "fullSummary": "Una lunga e travagliata discussione in commissione Bilancio alla Camera è durata quasi tutta la notte: va approvato tutto entro fine anno",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/19/ritardo-legge-bilancio-condono/"
+    },
     {
       "cat": "politica",
       "title": "La lettera che mostra la gestione caotica del ministero dei Trasporti",
@@ -13,7 +21,7 @@
       "cat": "politica",
       "title": "Persino Francesco Boccia ora è pessimista sull&#8217;accordo col Movimento 5 Stelle",
       "summary": "Lo dimostra un messaggio mandato in chat alle 2 di notte di domenica ai senatori del PD, dopo la sospensione dei negoziati tra Schlein e Con…",
-      "fullSummary": "Secondo quanto riportato nell'articolo, Francesco Boccia, capogruppo del Partito Democratico al Senato e consigliere della segretaria Elly Schlein, ha dovuto constatare l’impossibilità di raggiungere un’intesa programmatica con il Movimento 5 Stelle guidato da Giuseppe Conte. Tale presa d'atto è emersa attraverso un messaggio inviato alle due di notte ai senatori dem, dopo la decisione di sospendere i negoziati della coalizione di centrosinistra a seguito di un lungo confronto.\n\nIl nodo centrale che ha bloccato la trattativa ha riguardato il sostegno militare all'Ucraina contro la Russia. Boccia, che all'interno della dirigenza del PD aveva lavorato più di tutti per individuare una mediazione gradita al M5S, ha spiegato che non è stato possibile raggiungere una sintesi condivisa. Nel testo inviato ai colleghi, l'esponente dem ha ribadito che la ricerca della pace, il contrasto al riarmo e gli aiuti umanitari costituiscono un'unica responsabilità politica, rivendicando il rispetto per la storia del proprio partito.\n\nBoccia ha comunque difeso i progressi ottenuti sulle altre tematiche, tra cui il contrasto alle diseguaglianze economiche e la visione dello Stato, specificando che l’interruzione del tavolo non rappresenta la fine del progetto unitario, ma un chiarimento utile a renderlo solido. Ha quindi esortato i parlamentari a non alimentare polemiche.\n\nIl fallimento giunge dopo diversi tentativi di conciliazione. Mentre altri esponenti della segreteria, come Peppe Provenzano e Alessandro Alfieri, consideravano pretestuose le chiusure del M5S, Boccia aveva continuato a mediare, sostenuto da Schlein. Tuttavia, già in vista del Consiglio Europeo del 9 dicembre il tentativo di presentare una risoluzione congiunta era sfumato. Infine, una proposta di compromesso avanzata da Boccia sulla protezione di civili e infrastrutture energetiche, pur accettata da tutte le altre forze di centrosinistra, è stata respinta dal M5S al termine di un confronto in videoconferenza, sancendo la rottura.",
+      "fullSummary": "Lo dimostra un messaggio mandato in chat alle 2 di notte di domenica ai senatori del PD, dopo la sospensione dei negoziati tra Schlein e Conte",
       "source": "Il Post",
       "url": "https://www.ilpost.it/2026/12/17/armi-ucraina-pd-m5s-campo-largo-tavoli-francesco-boccia/"
     },
@@ -21,49 +29,57 @@
       "cat": "politica",
       "title": "Com&#8217;è che l&#8217;Italia mantiene il segreto sulle armi date all&#8217;Ucraina",
       "summary": "Per molti versi è un'anomalia, in Europa: c'entra il contesto politico italiano e un po' anche il Vaticano",
-      "fullSummary": "Secondo l’articolo, l’Italia è l’unico paese europeo ad aver mantenuto costantemente segreti, dal febbraio 2022 a oggi, i dettagli delle armi inviate all’Ucraina. Questo sistema, introdotto originariamente dal governo di Mario Draghi e proseguito da Giorgia Meloni in vista della proroga fino al 2027, si basa su decreti-legge annuali e pacchetti interministeriali illustrati esclusivamente in seduta segreta al Copasir. Tale riservatezza ha generato continue polemiche politiche interne, sollevate in particolare da forze come la Lega, il Movimento 5 Stelle e Futuro Nazionale.\n\nAll’origine, la scelta derivava da un’intesa tra Draghi, Macron e Scholz, concepita per evitare provocazioni verso la Russia e favorire una rapida soluzione diplomatica, a differenza della linea britannica assai più esplicita. A ciò si affiancavano motivi di sicurezza nazionale, legati alla cosiddetta ambiguità strategica e all’esigenza di non rivelare a paesi terzi l’entità effettiva, i limiti o le carenze delle scorte belliche dell'esercito italiano.\n\nSebbene Francia e Germania abbiano successivamente deciso di rendere noti molti dettagli a causa di pressioni politiche e critiche interne, l’Italia non ha mutato condotta. Nell’estate del 2022, nonostante l’allora ministro Guerini non riscontrasse controindicazioni tecniche alla desecretazione, i partiti preferirono mantenere il riserbo per non compromettere il consenso davanti agli elettori a ridosso della caduta dell'esecutivo Draghi.\n\nUna volta insediata, la presidente Meloni e il ministro Crosetto hanno rinnovato la segretezza, influenzati sia dalle motivazioni di partenza sia dall'orientamento di Papa Francesco, fortemente contrario all'invio di armi, che suggeriva prudenza nell'esporsi politicamente. Questa linea è rimasta ferma anche rispetto alle successive oscillazioni internazionali: mentre la Francia ha diffuso elenchi dettagliati dal marzo 2024 per mostrare il proprio impegno verso Kyiv, la Germania guidata da Merz, nel maggio 2025, ha nuovamente secretato i dati per incrementare gli aiuti limitando le contestazioni interne.",
+      "fullSummary": "Per molti versi è un'anomalia, in Europa: c'entra il contesto politico italiano e un po' anche il Vaticano",
       "source": "Il Post",
       "url": "https://www.ilpost.it/2026/12/17/armi-ucraina-segreto-copasir-decreto-meloni-zelensky/"
     },
     {
-      "cat": "politica",
-      "title": "Giuseppe Conte è esattamente dove voleva essere",
-      "summary": "Il racconto di nove mesi di dibattiti inconcludenti nel centrosinistra e di tutto quello che è successo dietro le dichiarazioni di facciata",
-      "fullSummary": "Il racconto di nove mesi di dibattiti inconcludenti nel centrosinistra e di tutto quello che è successo dietro le dichiarazioni di facciata",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/15/conte-schlein-primarie-armi-ucraina-campo-largo/"
-    },
-    {
       "cat": "mondo",
-      "title": "Il senatore statunitense che tutti temono alle audizioni",
-      "summary": "Con le sue domande dirette e le battute a volte umilianti il Repubblicano John Kennedy mette in difficoltà chiunque",
-      "fullSummary": "Con le sue domande dirette e le battute a volte umilianti il Repubblicano John Kennedy mette in difficoltà chiunque",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/18/profilo-senatore-john-kennedy-audizioni/"
-    },
-    {
-      "cat": "mondo",
-      "title": "Nell’amministrazione Trump si muove qualcosa su Cuba",
-      "summary": "Il presidente è tornato a minacciare interventi militari come non faceva da mesi",
-      "fullSummary": "Il presidente è tornato a minacciare interventi militari come non faceva da mesi",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/18/trump-cuba-minacce/"
-    },
-    {
-      "cat": "mondo",
-      "title": "In Croazia c&#8217;è una crisi di governo, e la colpa è di un monumento",
-      "summary": "Ossia il memoriale di una famiglia serba uccisa nella guerra degli anni Novanta",
-      "fullSummary": "Ossia il memoriale di una famiglia serba uccisa nella guerra degli anni Novanta",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/18/croazia-crisi-di-governo-serbi-memoriale/"
-    },
-    {
-      "cat": "mondo",
-      "title": "In Germania è stata creata una commissione per valutare se AfD possa essere dichiarata illegale",
+      "title": "L&#8217;Ucraina ha incriminato un uomo per l&#8217;attentato in cui fu ucciso il generale Serhii Sirchenko",
       "summary": "",
-      "fullSummary": "Secondo quanto riportato nel testo, il Bundesrat, la camera alta del parlamento tedesco, ha approvato l'istituzione di una commissione con il compito di valutare la presenza di basi giuridiche utili a proibire il partito di estrema destra Alternative für Deutschland (AfD). L'obiettivo consiste nell'accertare l'esistenza di prove che dimostrino come il partito minacci deliberatamente il funzionamento democratico della Germania. L'organismo parlamentare avrà tempo fino all'1 novembre 2027 per rendere nota la propria valutazione in merito.\n\nQualora la commissione stabilisse che sussiste la possibilità concreta di vietare la formazione politica, il Bundesrat potrebbe formalizzare la richiesta di messa al bando dinanzi alla Corte costituzionale. Per l'approvazione del provvedimento, all'interno della Corte sarà richiesta la maggioranza qualificata dei due terzi dei giudici votanti.\n\nLa decisione del parlamento è giunta la settimana successiva all'insediamento di un esecutivo guidato da AfD nello stato federato della Sassonia-Anhalt, il quale rappresenta il primo governo statale affidato all'estrema destra dalla fine della Seconda guerra mondiale. In risposta alla decisione di costituire l'organo di valutazione, il primo ministro della Sassonia-Anhalt, Ulrich Siegmund, ha qualificato la commissione come un espediente per liberarsi di una concorrenza non gradita.\n\nInfine, il testo ripercorre i precedenti storici in materia: a seguito della messa al bando del Partito nazista decretata nel 1945 dalle forze occupanti degli Alleati, la Corte costituzionale tedesca ha proibito unicamente due formazioni politiche, entrambe negli anni Cinquanta all'interno della Germania Ovest. Si tratta del Partito socialista del Reich, forza collocata all'estrema destra, e del Partito comunista di Germania. Il divieto imposto a questi due partiti è tuttora pienamente in vigore.",
+      "fullSummary": "L&#8217;Ucraina ha incriminato un uomo per l&#8217;attentato in cui fu ucciso il generale Serhii Sirchenko",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/18/germania-commissione-afd-illegale/"
+      "url": "https://www.ilpost.it/2026/12/19/indagini-attentato-morte-importante-generale-ucraino/"
+    },
+    {
+      "cat": "mondo",
+      "title": "Un altro discorso radicale e sconclusionato di Pete Hegseth",
+      "summary": "Ha detto che le sue idee sul futuro dell'America si riassumono in «Bibbie, bambini, confini e pallottole»",
+      "fullSummary": "Ha detto che le sue idee sul futuro dell'America si riassumono in «Bibbie, bambini, confini e pallottole»",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/19/hegseth-bibbie-bambini-confini-pallottole/"
+    },
+    {
+      "cat": "mondo",
+      "title": "La Romania ha accusato la Russia di aver attaccato tre navi nelle sue acque",
+      "summary": "Sono state colpite vicino al confine con l'Ucraina e il presidente rumeno dice di non avere dubbi sulla responsabilità degli attacchi",
+      "fullSummary": "Sono state colpite vicino al confine con l'Ucraina e il presidente rumeno dice di non avere dubbi sulla responsabilità degli attacchi",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/19/navi-mercantili-colpite-droni-mar-nero-romania/"
+    },
+    {
+      "cat": "mondo",
+      "title": "Due attacchi informatici stanno mandando in crisi il Natale in Australia",
+      "summary": "Hanno colpito la più grande catena di supermercati del paese: in molti negozi mancano frutta, verdura e carne, e i fornitori non sanno a chi…",
+      "fullSummary": "Hanno colpito la più grande catena di supermercati del paese: in molti negozi mancano frutta, verdura e carne, e i fornitori non sanno a chi vendere i loro prodotti",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/19/attacco-informatico-crisi-natale-australia/"
+    },
+    {
+      "cat": "sport",
+      "title": "Un po&#8217; di foto di Alberto Tomba, che ha 60 anni",
+      "summary": "Si è ritirato da quasi 30, ma è ancora uno degli sportivi italiani più famosi e ricordati",
+      "fullSummary": "Si è ritirato da quasi 30, ma è ancora uno degli sportivi italiani più famosi e ricordati",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/19/alberto-tomba-60-anni-foto/"
+    },
+    {
+      "cat": "sport",
+      "title": "Due per cui tifare ai Mondiali di freccette",
+      "summary": "Un adolescente di talento e la seconda donna di sempre a vincere una partita nel torneo",
+      "fullSummary": "Un adolescente di talento e la seconda donna di sempre a vincere una partita nel torneo",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/19/primo-turno-mondiali-freccette-storie-greaves-self/"
     },
     {
       "cat": "sport",
@@ -80,22 +96,6 @@
       "fullSummary": "Matteo Berrettini non giocherà i prossimi Australian Open di tennis",
       "source": "Il Post",
       "url": "https://www.ilpost.it/2026/12/18/berrettini-australian-open-2027-rinuncia-infortunio-cos-ha/"
-    },
-    {
-      "cat": "sport",
-      "title": "Parliamo ancora della Coppa Davis del 1976",
-      "summary": "Ma in modo molto diverso rispetto ad allora, quando in pochi celebrarono la vittoria della Nazionale italiana di tennis nel Cile di Pinochet",
-      "fullSummary": "Ma in modo molto diverso rispetto ad allora, quando in pochi celebrarono la vittoria della Nazionale italiana di tennis nel Cile di Pinochet",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/18/coppa-davis-1976-50-anni-libri-documentari-narrazione/"
-    },
-    {
-      "cat": "sport",
-      "title": "Sono tempi duri per i Cowboys",
-      "summary": "Quelli che giocano in NFL",
-      "fullSummary": "Nonostante un valore stimato in circa 17 miliardi di dollari, uno stadio moderno e la celebre etichetta di “squadra d’America”, i Dallas Cowboys vivono una prolungata crisi sportiva. La franchigia texana non vince il campionato NFL né raggiunge il Super Bowl dal 1996 e quest'anno rischia di mancare i playoff per la terza volta consecutiva, con il timore aggiuntivo che i grandi rivali, i San Francisco 49ers, tornino al successo prima di loro.\n\nGran parte delle critiche si concentra sull’ottantaquattrenne Jerry Jones, proprietario e insolitamente anche direttore sportivo del club. Dopo i tre titoli vinti negli anni Novanta, Jones ha spesso anteposto il fascino del brand e l'attenzione dei media ai risultati sul campo. La sua gestione del tetto salariale ha causato gravi squilibri contrattuali: ha scelto allenatori poco costosi, ha pagato oltre misura alcuni atleti e ha dovuto cedere elementi determinanti come Micah Parsons nel 2025.\n\nAttualmente la squadra vanta un attacco di alto livello imperniato sul quarterback Dak Prescott, ma continua a schierare una delle difese peggiori della lega. I recenti correttivi del capo allenatore Brian Schottenheimer, che ha ingaggiato il coordinatore difensivo Christian Parker e inserito l’esordiente Caleb Downs, non hanno invertito la tendenza. La situazione è peggiorata con l'amara sconfitta del Ringraziamento contro i Philadelphia Eagles, trascinati dal quarterback Joe Milton, scartato e ceduto proprio da Dallas meno di due mesi prima.\n\nA quattro partite dalla conclusione della stagione regolare di diciassette gare, i Cowboys possono ancora sperare nella qualificazione ai playoff sfruttando il basso livello della propria divisione. Lo scontro di domenica contro i Los Angeles Rams sarà determinante: secondo le statistiche della NFL, Dallas ha soltanto il 4 per cento di possibilità di accedere alla fase finale, contro il 17 per cento della formazione avversaria.",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/18/dallas-cowboys-nfl-problemi/"
     },
     {
       "cat": "scienza",
