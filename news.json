@@ -1,14 +1,6 @@
 {
-  "generatedAt": "2026-12-20T21:19:42.537Z",
+  "generatedAt": "2026-12-21T04:50:03.101Z",
   "items": [
-    {
-      "cat": "politica",
-      "title": "Il governo è ancora incartato sull’idroelettrico",
-      "summary": "L'ultima versione della legge di bilancio scontenta la Lega e non ha convinto le regioni del Nord, che hanno annunciato un ricorso alla Cort…",
-      "fullSummary": "L'ultima versione della legge di bilancio scontenta la Lega e non ha convinto le regioni del Nord, che hanno annunciato un ricorso alla Corte Costituzionale",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/20/governo-incartato-idroelettrico/"
-    },
     {
       "cat": "politica",
       "title": "La legge di bilancio toglie parecchi soldi alle regioni",
@@ -34,36 +26,68 @@
       "url": "https://www.ilpost.it/2026/12/19/ritardo-legge-bilancio-condono/"
     },
     {
+      "cat": "politica",
+      "title": "La lettera che mostra la gestione caotica del ministero dei Trasporti",
+      "summary": "Il viceministro ha deciso di attaccare pubblicamente Ferrovie dello Stato senza avvisare il suo capo, cioè Matteo Salvini: dietro c'è tutta …",
+      "fullSummary": "Il viceministro ha deciso di attaccare pubblicamente Ferrovie dello Stato senza avvisare il suo capo, cioè Matteo Salvini: dietro c'è tutta una storia",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/18/rixi-salvini-lettera-ministero-trasporti-ferrovie-dello-stato/"
+    },
+    {
       "cat": "mondo",
-      "title": "Gli Houthi hanno colpito varie strutture energetiche saudite e ora minacciano i porti",
+      "title": "C&#8217;è una nuova crisi diplomatica fra India e Pakistan, per uno scontro a fuoco sul confine",
       "summary": "",
-      "fullSummary": "Gli Houthi hanno colpito varie strutture energetiche saudite e ora minacciano i porti",
+      "fullSummary": "C&#8217;è una nuova crisi diplomatica fra India e Pakistan, per uno scontro a fuoco sul confine",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/20/houthi-arabia-saudita-attacchi/"
+      "url": "https://www.ilpost.it/2026/12/20/india-pakistan-scontro-fuoco/"
     },
     {
       "cat": "mondo",
-      "title": "Almeno sei persone sono state uccise negli scontri in Bangladesh tra polizia e sostenitori dell&#8217;ex prima ministra Sheikh Hasina",
+      "title": "Hezbollah ha bloccato il centro di Beirut con un&#8217;altra manifestazione contro il governo",
+      "summary": "Decine di migliaia di persone hanno protestato di nuovo contro il processo a 13 miliziani e il progetto del governo di disarmare il gruppo",
+      "fullSummary": "Decine di migliaia di persone hanno protestato di nuovo contro il processo a 13 miliziani e il progetto del governo di disarmare il gruppo",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/20/hezbollah-manifestazione-beirut/"
+    },
+    {
+      "cat": "mondo",
+      "title": "In Francia la polizia ha fortemente limitato le manifestazioni",
+      "summary": "Sono stati impiegati 70mila agenti per 73mila manifestanti: cortei vietati, controlli continui e oltre 650 fermi per evitare disordini come …",
+      "fullSummary": "Sono stati impiegati 70mila agenti per 73mila manifestanti: cortei vietati, controlli continui e oltre 650 fermi per evitare disordini come quelli di ottobre",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/20/francia-manifestazioni-polizia-divieti/"
+    },
+    {
+      "cat": "mondo",
+      "title": "Venticinque anni fa l&#8217;Argentina era nel caos",
+      "summary": "Nel dicembre del 2001 enormi proteste contro la crisi economica causarono 39 morti, e in pochi giorni cambiarono cinque presidenti",
+      "fullSummary": "Nel dicembre del 2001 enormi proteste contro la crisi economica causarono 39 morti, e in pochi giorni cambiarono cinque presidenti",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/20/argentinazo-crisi-25-anni/"
+    },
+    {
+      "cat": "sport",
+      "title": "Perugia ha vinto il Mondiale per club maschile di pallavolo per il secondo anno di fila",
       "summary": "",
-      "fullSummary": "Almeno sei persone sono state uccise negli scontri in Bangladesh tra polizia e sostenitori dell&#8217;ex prima ministra Sheikh Hasina",
+      "fullSummary": "Perugia ha vinto il Mondiale per club maschile di pallavolo per il secondo anno di fila",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/19/scontri-sostenitori-hasina-bangladesh/"
+      "url": "https://www.ilpost.it/2026/12/20/perugia-pallavolo-mondiale-vittoria/"
     },
     {
-      "cat": "mondo",
-      "title": "Un’altra protesta dei sostenitori di Netanyahu a Tel Aviv",
-      "summary": "La seconda contro il nuovo governo di Gadi Eisenkot in Israele: ci sono stati scontri con la polizia e più di 40 agenti sono stati feriti",
-      "fullSummary": "La seconda contro il nuovo governo di Gadi Eisenkot in Israele: ci sono stati scontri con la polizia e più di 40 agenti sono stati feriti",
+      "cat": "sport",
+      "title": "Sara Casasola ha vinto due gare della Coppa del Mondo di ciclocross in due giorni: ora ha un grosso vantaggio in classifica",
+      "summary": "",
+      "fullSummary": "Sara Casasola ha vinto due gare della Coppa del Mondo di ciclocross in due giorni: ora ha un grosso vantaggio in classifica",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/19/proteste-israele-governo-eisenkot-tel-aviv/"
+      "url": "https://www.ilpost.it/2026/12/20/sara-casasola-quarta-vittoria-consecutiva/"
     },
     {
-      "cat": "mondo",
-      "title": "Per l&#8217;intelligence statunitense dietro l&#8217;esplosione in Serbia c&#8217;è la Russia",
-      "summary": "Lo scrive il New York Times citando fonti anonime a conoscenza delle indagini: era un'ipotesi circolata da subito, ma senza conferme",
-      "fullSummary": "Lo scrive il New York Times citando fonti anonime a conoscenza delle indagini: era un'ipotesi circolata da subito, ma senza conferme",
+      "cat": "sport",
+      "title": "Scalare l&#8217;Everest da solo, in inverno e senza ossigeno supplementare",
+      "summary": "È quello che proverà a fare tra pochi giorni l'alpinista tedesco Jost Kobusch, che da anni tenta un'impresa mai fatta prima sulla Cresta ove…",
+      "fullSummary": "È quello che proverà a fare tra pochi giorni l'alpinista tedesco Jost Kobusch, che da anni tenta un'impresa mai fatta prima sulla Cresta ovest",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/19/esplosioni-serbia-intelligence-statunitense-russia/"
+      "url": "https://www.ilpost.it/2026/12/20/everest-inverno-jost-kobusch/"
     },
     {
       "cat": "sport",
@@ -74,28 +98,12 @@
       "url": "https://www.ilpost.it/2026/12/19/alberto-tomba-60-anni-foto/"
     },
     {
-      "cat": "sport",
-      "title": "Due per cui tifare ai Mondiali di freccette",
-      "summary": "Un adolescente di talento e la seconda donna di sempre a vincere una partita nel torneo",
-      "fullSummary": "Un adolescente di talento e la seconda donna di sempre a vincere una partita nel torneo",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/19/primo-turno-mondiali-freccette-storie-greaves-self/"
-    },
-    {
-      "cat": "sport",
-      "title": "Dominik Paris è uno con pochi fronzoli",
-      "summary": "Non le manda mai a dire, e se non fosse diventato un formidabile sciatore avrebbe fatto «il malgaro, il muratore oppure il cuoco»",
-      "fullSummary": "Non le manda mai a dire, e se non fosse diventato un formidabile sciatore avrebbe fatto «il malgaro, il muratore oppure il cuoco»",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/18/dominik-paris-sci-alpino-val-gardena-carriera-vittorie/"
-    },
-    {
-      "cat": "sport",
-      "title": "Matteo Berrettini non giocherà i prossimi Australian Open di tennis",
-      "summary": "",
-      "fullSummary": "Matteo Berrettini non giocherà i prossimi Australian Open di tennis",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/18/berrettini-australian-open-2027-rinuncia-infortunio-cos-ha/"
+      "cat": "scienza",
+      "title": "Si è mai provato a fermare un uragano?",
+      "summary": "Nel 1947 i ricercatori del progetto Cirrus tentarono di deviare l&#039;uragano King lanciandovi sopra 86 kg di ghiaccio secco: l&#039;esperi…",
+      "fullSummary": "Nel 1947 i ricercatori del progetto Cirrus tentarono di deviare l&#039;uragano King lanciandovi sopra 86 kg di ghiaccio secco: l&#039;esperimento sembr&amp;ograve; funzionare, ma la tempesta vir&amp;ograve; verso la costa causando 2 milioni di dollari di danni.",
+      "source": "Focus.it",
+      "url": "https://www.focus.it/scienza/scienze/si-e-mai-provato-a-fermare-un-uragano"
     },
     {
       "cat": "scienza",
@@ -120,14 +128,6 @@
       "fullSummary": "L&#039;utero inizia a rinnovare il suo rivestimento ancora prima di espellere tessuto con le mestruazioni. Il processo con cui lo fa era sconosciuto.",
       "source": "Focus.it",
       "url": "https://www.focus.it/scienza/salute/una-cosa-che-eravamo-certi-di-sapere-sulle-mestruazioni-e-sbagliata"
-    },
-    {
-      "cat": "scienza",
-      "title": "La &quot;ferita&quot; magnetica della Terra si allarga",
-      "summary": "Il nuovo rapporto sul campo geomagnetico conferma che l&#039;area della Terra meno protetta dalle radiazioni cosmiche continua a crescere, a…",
-      "fullSummary": "Il nuovo rapporto sul campo geomagnetico conferma che l&#039;area della Terra meno protetta dalle radiazioni cosmiche continua a crescere, aumentando i rischi per i satelliti in orbita bassa. Intanto il polo nord magnetico si sposta verso la Siberia.",
-      "source": "Focus.it",
-      "url": "https://www.focus.it/scienza/spazio/la-ferita-magnetica-della-terra-si-allarga-l-anomalia-del-sud-atlantico-indebolisce-lo-scudo-del-pianeta"
     },
     {
       "cat": "storia",
