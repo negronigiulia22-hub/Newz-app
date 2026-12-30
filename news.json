@@ -1,11 +1,19 @@
 {
-  "generatedAt": "2026-12-29T23:22:27.721Z",
+  "generatedAt": "2026-12-30T05:53:55.764Z",
   "items": [
+    {
+      "cat": "politica",
+      "title": "Cosa cambia per te con la legge di bilancio: ma proprio per te",
+      "summary": "Rispondi a poche domande per sapere quali misure ti riguardano, dalla riduzione dell'Irpef al bollo auto, e con quali conseguenze",
+      "fullSummary": "Rispondi a poche domande per sapere quali misure ti riguardano, dalla riduzione dell'Irpef al bollo auto, e con quali conseguenze",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/29/cosa-cambia-per-te-legge-bilancio/"
+    },
     {
       "cat": "politica",
       "title": "Il governo ha approvato il decreto sulle armi all&#8217;Ucraina, con un nuovo compromesso",
       "summary": "Per far contento Salvini, Meloni si è impegnata a non mandare nuove armi prima delle elezioni",
-      "fullSummary": "Secondo quanto riportato nell'articolo, il Consiglio dei ministri ha approvato il decreto-legge che proroga fino al 2027 la deroga alla legge del 1990 che impedisce di cedere armi a paesi in guerra, consentendo così la prosecuzione degli aiuti militari all'Ucraina. Il provvedimento, analogo a quello dell'anno precedente, dà priorità a materiali sanitari, logistici, a uso civile e a sistemi difensivi contro droni, missili, attacchi aerei e informatici. Il testo non stabilisce la quantità o la tipologia di forniture, rimandando le decisioni operative a successivi pacchetti governativi secretati, notificati unicamente al Copasir.\n\nL'approvazione è scaturita da un compromesso interno alla maggioranza: il segretario della Lega, Matteo Salvini, ha vincolato il proprio sostegno alla garanzia che non vengano inviate nuove armi fino alle prossime elezioni o al termine della legislatura. Nonostante Salvini intendesse inserire tale condizione direttamente nel decreto, la presidente del Consiglio Giorgia Meloni si è opposta a causa dell'incertezza sulla data del voto. Salvini ha comunque dichiarato valido l'impegno verbale della premier. L'accordo consente a Meloni e al ministro degli Esteri Antonio Tajani di riaffermare l'appoggio all'Ucraina e a Salvini di presentare l'intesa come un blocco delle armi al proprio elettorato.\n\nIl provvedimento dovrà essere convertito in legge dal parlamento entro 60 giorni, accompagnato da una risoluzione di indirizzo politico. La Lega intende provare a formalizzare in quest'atto lo stop ai nuovi invii, incontrando l'opposizione di Forza Italia. All'interno della Lega si registrano inoltre divergenze, evidenziate dalle dimissioni e dalle critiche del senatore Massimo Garavaglia verso la strategia del segretario. La votazione risulterà complessa anche per le forze di centrosinistra, alle prese con la campagna per le primarie di coalizione: nel precedente voto di febbraio il Partito Democratico si era espresso a favore della conversione, mentre Alleanza Verdi e Sinistra e il Movimento 5 Stelle di Giuseppe Conte avevano votato contro.",
+      "fullSummary": "Per far contento Salvini, Meloni si è impegnata a non mandare nuove armi prima delle elezioni",
       "source": "Il Post",
       "url": "https://www.ilpost.it/2026/12/29/decreto-ucraina-compromesso-elezioni/"
     },
@@ -13,7 +21,7 @@
       "cat": "politica",
       "title": "La legge di bilancio è stata approvata definitivamente",
       "summary": "Ma alcune norme cambieranno ancora, a partire da quella sui conti cointestati",
-      "fullSummary": "Secondo quanto riportato nell'articolo, il Senato ha approvato in via definitiva la legge di bilancio con 107 voti favorevoli e 60 contrari. Per evitare l'esercizio provvisorio, il governo ha posto la questione di fiducia, determinando la decadenza dei 1.252 emendamenti presentati dalle opposizioni. La manovra, che vale circa 26 miliardi di euro e comprende oltre 200 misure, assegna le quote di spesa maggiori alla difesa (4,4 miliardi) e all'energia (3,8 miliardi).\n\nSul piano fiscale, il testo introduce una riduzione dell'IRPEF per redditi superiori a 50mila euro limitata al 2027, l'innalzamento della soglia del regime forfettario a 100mila euro e l'esenzione del bollo auto per un veicolo fino a 80 kilowatt, anch'essa per il solo 2027. Per la previdenza, si potrà andare in pensione a 64 anni con 38 o 39 anni di contributi a fronte di un assegno ridotto, compensato da una minore rivalutazione per le pensioni oltre i 2.447 euro. Gli over 75 con redditi sotto i 28mila euro potranno ottenere un contributo per spese mediche nel 2027. Vengono inoltre disposte agevolazioni per gli under 30 al primo contratto stabile, un fondo di risparmio per i nati dal 2027 e l'accoglimento automatico dei vecchi condoni edilizi in sospeso. L'esecutivo ha invece ritirato il taglio di 7mila posti nella scuola e alleggerito le misure su banche e trasferimenti di residenza all'estero.\n\nDiverse disposizioni restano tuttavia al centro del dibattito: la maggioranza ha promesso modifiche sul divieto di accreditare lo stipendio su conti cointestati, norma proposta da Elena Bonetti per favorire l'indipendenza femminile. Forti contrasti riguardano poi l'obbligo per le centrali idroelettriche di cedere energia al GSE a prezzi stabiliti dallo Stato, contro cui varie regioni hanno annunciato ricorso alla Corte costituzionale per difendere le proprie competenze. Analoghe proteste regionali interessano la sanità, dove i fondi assegnati, circa 4 miliardi, sono inferiori ai 6,8 miliardi richiesti.",
+      "fullSummary": "Ma alcune norme cambieranno ancora, a partire da quella sui conti cointestati",
       "source": "Il Post",
       "url": "https://www.ilpost.it/2026/12/29/legge-bilancio-2027-approvata-senato/"
     },
@@ -21,55 +29,47 @@
       "cat": "politica",
       "title": "Si sono dimessi il senatore Massimo Garavaglia e la senatrice Giusy Versace",
       "summary": "",
-      "fullSummary": "Si sono dimessi il senatore Massimo Garavaglia e la senatrice Giusy Versace",
+      "fullSummary": "Secondo quanto riportato nell'articolo, martedì il Senato ha approvato le dimissioni del senatore Massimo Garavaglia, appartenente alla Lega, e della senatrice Giusy Versace, esponente di Noi Moderati. La ragione principale di tale scelta è legata alla loro attesa nomina all'interno della direzione dell’Organismo per la parità. Questo ente indipendente, incaricato di svolgere attività di controllo e mediazione nei casi di discriminazione, entrerà ufficialmente in funzione il 1° gennaio del 2027, prendendo il posto dell’UNAR (Ufficio nazionale antidiscriminazioni razziali). La guida dell'organismo sarà affidata a un presidente e a quattro membri, i quali svolgeranno un mandato non rinnovabile della durata di sette anni, caratterizzato dall'impossibilità di ricoprire contemporaneamente altri incarichi pubblici. Tale prospettiva è stata confermata poco dopo l'annuncio anche dal senatore leghista Claudio Borghi sul social network X.\n\nIl testo evidenzia come la decisione dei due parlamentari si collochi all'interno di precisi scenari politici. I principali quotidiani italiani avevano già anticipato le dimissioni di Garavaglia, che si trovava in aperta contrapposizione con il segretario federale Matteo Salvini; Garavaglia lo aveva infatti sfidato, uscendo sconfitto, nelle elezioni interne per la segreteria, indette da Salvini per rafforzare la propria posizione in vista delle future elezioni politiche. Di conseguenza, per Garavaglia le prospettive di ottenere una ricandidatura erano minime. Considerazioni simili vengono ricondotte anche al percorso di Giusy Versace, giunta al termine della sua seconda legislatura dopo essere stata eletta alla Camera dei deputati nel 2018 con Forza Italia, successivamente nel 2022 all'interno delle liste del Terzo Polo (Azione – Italia Viva) e infine passata a Noi Moderati.\n\nA subentrare ai due senatori dimissionari a Palazzo Madama saranno Marzia Casolati e Monica Colombo. Poiché l'elezione di Garavaglia e Versace era avvenuta tramite collegi plurinominali, il ricambio parlamentare non richiederà lo svolgimento di elezioni suppletive.",
       "source": "Il Post",
       "url": "https://www.ilpost.it/2026/12/29/dimissioni-massimo-garavaglia-giusy-versace/"
     },
     {
-      "cat": "politica",
-      "title": "Il governo si è impegnato a correggere la stortura più grossa sul voto fuori sede",
-      "summary": "Attualmente la norma impone un larghissimo anticipo per revocare la richiesta, con un testo ambiguo",
-      "fullSummary": "La commissione Affari costituzionali del Senato ha approvato un ordine del giorno, proposto da Fratelli d’Italia e sostenuto dall'intera maggioranza, che impegna il governo a chiarire e correggere la disciplina relativa al voto fuori sede. Il testo affronta una criticità sollevata da associazioni e attivisti, riguardante le procedure e i tempi per revocare una domanda di voto a distanza precedentemente inoltrata. L'atto parlamentare, che costituisce un impegno politico privo di valore normativo vincolante, suggerisce di consentire la cancellazione dagli elenchi dei votanti fuori sede fino a sette giorni dopo la convocazione ufficiale dei comizi elettorali.\n\nLa disciplina attuale, inserita nella riforma elettorale, fissa scadenze anticipate per presentare domanda: entro il 31 dicembre per chi studia o lavora lontano da casa, oppure almeno 45 giorni prima del voto per motivi di salute o per chi matura i requisiti nel 2027. La norma è tuttavia priva di indicazioni chiare sulla revoca, portando i comuni ad applicare interpretazioni eterogenee: alcuni ritenevano possibile ritirare l'istanza fino a 45 giorni prima delle elezioni, altri consideravano valida solo la revoca entro il 31 dicembre 2026. Tale incertezza creava problemi a chi non poteva prevedere la propria disponibilità con largo anticipo, complice la mancanza di una data elettorale già fissata.\n\nLa stortura principale sarebbe emersa in caso di election day, qualora le elezioni politiche fossero accorpate alle amministrative previste in città come Roma, Milano, Torino, Bologna, Napoli e Palermo. Poiché il voto fuori sede è consentito solo per le consultazioni politiche ed europee, l'impossibilità di revoca avrebbe costretto gli elettori a scegliere a quale delle due votazioni partecipare.\n\nL'approvazione dell'ordine del giorno, avvenuta durante l'esame della legge di bilancio, non rende subito effettiva la finestra dei sette giorni, ma affida all'esecutivo il compito di formalizzarla, probabilmente all'interno del futuro decreto elezioni.",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/29/voto-fuori-sede-correzione-revoca/"
-    },
-    {
       "cat": "mondo",
-      "title": "Il re di Spagna ha formalmente incaricato il leader del Partito Popolare Alberto Núñez Feijóo di formare un governo",
+      "title": "Un esponente di spicco del crimine organizzato della Corsica è stato ucciso nel centro di Cannes",
       "summary": "",
-      "fullSummary": "Il re spagnolo Felipe VI ha affidato formalmente ad Alberto Núñez Feijóo, leader del Partito Popolare (PP) di centrodestra, l’incarico di formare un nuovo governo. Questa decisione fa seguito all'esito delle elezioni parlamentari tenutesi lo scorso 29 novembre, vinte proprio dal Partito Popolare. In tale consultazione, la formazione guidata da Feijóo ha ottenuto 132 seggi alla Camera bassa del parlamento spagnolo, l'organo legislativo composto da 350 seggi a cui compete il passaggio della votazione della fiducia al governo.\n\nPer conseguire la maggioranza necessaria a sostenere l'esecutivo all'interno dell'assemblea parlamentare è richiesta una quota di 176 seggi. In questo contesto, il partito di estrema destra Vox ha già reso noto che garantirà il proprio supporto a Feijóo. Alle recenti elezioni politiche, Vox si è affermato come terza forza, riuscendo a eleggere 52 deputati alla Camera.\n\nNonostante l'apertura al sostegno, la formula con cui si concretizzerà l'apporto parlamentare di Vox non è stata ancora precisata. Il leader del partito, Santiago Abascal, non ha infatti chiarito se la sua compagine intenda fare ingresso formale all'interno di una coalizione di governo con il Partito Popolare, oppure se intenda limitarsi a fornire un appoggio esterno. I due partiti condividono comunque già intese di governo a livello locale, amministrando congiuntamente quattro regioni della Spagna: l'Estremadura, l'Aragona, l'Andalusia e la Castiglia e León.\n\nA fronte di questo assetto, Alberto Núñez Feijóo ha fissato pubblicamente le tempistiche del suo percorso politico e istituzionale, affermando che il proprio obiettivo è quello di presentarsi alla Camera bassa e ottenere il voto di fiducia nel corso della settimana dell’11 gennaio.",
+      "fullSummary": "Un esponente di spicco del crimine organizzato della Corsica è stato ucciso nel centro di Cannes",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/29/spagna-feijoo-governo-incarico/"
+      "url": "https://www.ilpost.it/2026/12/29/esponente-criminalita-corsica-ucciso-cannes/"
     },
     {
       "cat": "mondo",
-      "title": "In Nigeria almeno 41 persone sono morte in un grave incidente stradale",
+      "title": "L’Argentina metterà in vendita la cittadinanza",
+      "summary": "In cambio di almeno 500mila dollari, in controtendenza con molti paesi che hanno annullato programmi simili",
+      "fullSummary": "In cambio di almeno 500mila dollari, in controtendenza con molti paesi che hanno annullato programmi simili",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/29/argentina-cittadinanza-investimenti/"
+    },
+    {
+      "cat": "mondo",
+      "title": "La Lituania ha arrestato cinque persone accusate di avere rifornito il settore militare russo, aggirando le sanzioni",
       "summary": "",
-      "fullSummary": "Un grave incidente stradale si è verificato in Nigeria, determinando la morte di almeno 41 persone. La drammatica vicenda ha avuto luogo nella parte occidentale del paese africano, e nello specifico all'interno del territorio dello stato del Niger. Il sinistro si è consumato lungo la strada che collega direttamente le due città di Lambata e di Lapai.\n\nIl veicolo coinvolto in questo tragico accadimento è un camion, a bordo del quale, al momento dei fatti, viaggiava un numero molto consistente di persone, pari a un totale di 112 individui. Le conseguenze dell'incidente sono state pesantissime: oltre alle vittime accertate, il cui bilancio conta almeno 41 persone decedute, si registrano anche numerosi feriti. In base ai dati riportati, infatti, sono circa settanta le persone che hanno riportato ferite e lesioni in seguito all'evento.\n\nPer quanto concerne la dinamica dell'accaduto e le ragioni che hanno determinato il sinistro, le prime indagini svolte hanno fornito un quadro iniziale sulle circostanze dell'evento. Secondo quanto emerso da questi primi accertamenti investigativi, il conducente del camion stava guidando a una velocità eccessiva lungo il tragitto. Sarebbe stata proprio questa velocità sconsiderata e fuori limite ad aver provocato la perdita di controllo del mezzo pesante da parte dell'autista, portando così al tragico epilogo che ha coinvolto i presenti sul mezzo.\n\nIn conclusione, il bilancio dell'incidente stradale avvenuto nell'ovest della Nigeria, lungo il collegamento tra Lambata e Lapai nello stato del Niger, resta particolarmente grave. Con almeno 41 decessi confermati e circa settanta persone ferite tra i 112 individui presenti sul mezzo, le prime indagini individuano con chiarezza nella velocità eccessiva e nella conseguente perdita di controllo del camion i fattori scatenanti dell'intera tragedia.",
+      "fullSummary": "In Lituania la polizia ha arrestato cinque persone, nello specifico tre cittadini di nazionalità russa e due cittadini lituani, accusate di aver violato le sanzioni internazionali imposte contro la Russia e di aver messo a rischio gli interessi del Paese.\n\nL’operazione si basa sulle indagini condotte dall’agenzia investigativa lituana che si occupa specificamente del contrasto ai reati finanziari, nota con la sigla FNTT. Secondo quanto è stato ricostruito dagli investigatori, i soggetti coinvolti avevano provveduto a costituire sul territorio della Lituania due distinte società di facciata. Lo scopo primario di queste due entità fittizie era quello di rifornire il settore militare russo, procurandogli e inviandogli beni considerati essenziali e diverse attrezzature, eludendo in questo modo i divieti previsti dalle misure sanzionatorie.\n\nOltre alle società lituane, le cinque persone fermate risultano essere sospettate di aver esteso le proprie attività commerciali allestendo una rete di società intermediarie anche all’estero. Nello specifico, tali imprese di intermediazione sarebbero state aperte a Hong Kong e in Paesi come la Cina e gli Emirati Arabi Uniti. Attraverso questo schema societario internazionale, gli indagati potevano commerciare e movimentare prodotti e merci che provenivano originariamente da diversi paesi europei, tra i quali sono esplicitamente menzionati la Polonia, l’Estonia e la stessa Lituania.\n\nDurante lo svolgimento delle indagini, le autorità competenti hanno posto sotto sequestro una notevole quantità di beni e materiali: tra questi figurano documenti cartacei, dispositivi digitali, armi, gioielli e una somma in denaro contante superiore a 100mila euro. L'accusa ritenuta più grave tra quelle formulate nei confronti dei cinque individui riguarda l'aver prestato aiuto a un Paese straniero nell'esecuzione di atti diretti contro gli interessi della Lituania. Per questa specifica fattispecie di reato, la legge prevede una pena massima che può arrivare fino a un totale di dieci anni di carcere.",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/29/incidente-stradale-nigeria-camion/"
+      "url": "https://www.ilpost.it/2026/12/29/lituania-arresto-cittadini-russia-beni-settore-militare/"
     },
     {
       "cat": "mondo",
-      "title": "Chi comanda a Cuba",
-      "summary": "Raúl Castro ha 95 anni ed è ancora influente, ma da quando non è più presidente il potere si è diluito tra diversi incarichi e istituzioni",
-      "fullSummary": "Raúl Castro ha 95 anni ed è ancora influente, ma da quando non è più presidente il potere si è diluito tra diversi incarichi e istituzioni",
+      "title": "Come si vive a Cuba",
+      "summary": "Raccontato da lì: sono mesi che la situazione per la popolazione è insostenibile, dalla mancanza di carburante alla chiusura degli ospedali",
+      "fullSummary": "Raccontato da lì: sono mesi che la situazione per la popolazione è insostenibile, dalla mancanza di carburante alla chiusura degli ospedali",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/29/chi-comanda-cuba/"
-    },
-    {
-      "cat": "mondo",
-      "title": "È stata archiviata l&#8217;indagine spagnola per truffa sull&#8217;università Pegaso",
-      "summary": "",
-      "fullSummary": "È stata archiviata l&#8217;indagine spagnola per truffa sull&#8217;università Pegaso",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/29/archiviazione-indagine-pegaso-spagna/"
+      "url": "https://www.ilpost.it/2026/12/29/come-si-vive-cuba/"
     },
     {
       "cat": "sport",
       "title": "Come fanno a inquadrare il punto giusto nelle freccette in tv",
       "summary": "Grazie allo spotter, una persona che dev'essere veloce a fare i conti, conoscere i giocatori e soprattutto guardarli negli occhi",
-      "fullSummary": "Durante le trasmissioni televisive delle freccette, l'accuratezza delle inquadrature sul bersaglio è garantita dallo spotter. Questa figura ha il compito di prevedere dove il giocatore tirerà per comunicare tempestivamente alla regia quale dettaglio mostrare o ingrandire. Nelle partite sportive, infatti, si parte da 501 punti per arrivare a zero chiudendo obbligatoriamente con un tiro \"doppio\". Poiché le combinazioni utili sono molteplici e distribuite su aree diverse, lo spotter deve elaborare i calcoli matematici a una velocità superiore a quella degli atleti.\n\nTuttavia, il compito non riguarda solo la matematica. Come spiega Owen Binks, arbitro e spotter di Sky Sports, è cruciale osservare lo sguardo del giocatore tramite i monitor: seguire la direzione degli occhi consente di anticipare cambi di traiettoria, ad esempio quando si scende dal settore del 20 a quello del 19. Anche se le sequenze numeriche sono perlopiù schemi memorizzati, un errore di tiro costringe a ricalcoli istantanei, e lo spotter deve adeguarsi subito per evitare inquadrature tardive o stacchi bruschi.\n\nLa difficoltà aumenta in base alla rapidità e allo stile dei concorrenti. Lo spotter e giocatore Jarred Cole evidenzia che, oltre al calcolo mentale, è fondamentale studiare i pattern e la mentalità degli atleti. Alcuni preferiscono soluzioni atipiche per dare spettacolo, come Luke Littler, che per ottenere 150 punti ha colpito tre volte consecutive il centro rosso (bull).\n\nQueste dinamiche caratterizzano i Mondiali di Londra, trasmessi in Italia su DAZN. Il torneo entra ora negli ottavi di finale e vede protagonisti sia Littler, che punta al terzo titolo consecutivo, sia Beau Greaves, prima donna nella storia della competizione a vincere tre partite.",
+      "fullSummary": "Grazie allo spotter, una persona che dev'essere veloce a fare i conti, conoscere i giocatori e soprattutto guardarli negli occhi",
       "source": "Il Post",
       "url": "https://www.ilpost.it/2026/12/29/freccette-inquadratura-tv-spotter-mondiali/"
     },
@@ -85,7 +85,7 @@
       "cat": "sport",
       "title": "Che anno, per lo sport italiano",
       "summary": "In pista e in acqua, sugli sci, sulle macchine e sulle moto, con le racchette e, per una volta, pure con le mazze e le palle ovali",
-      "fullSummary": "Il 2026 è stato un anno eccezionale per lo sport italiano, che ha raggiunto il quarto posto nel World Ranking of Countries in Elite Sport. Tra Olimpiadi, Paralimpiadi, Europei di atletica e nuoto e Mondiali di nuoto in vasca corta, l’Italia ha conquistato 121 medaglie (41 d’oro, 37 d’argento e 43 di bronzo), figurando ottimamente anche in scherma, judo, canottaggio e ginnastica artistica.\n\nNelle competizioni individuali e nei motori sono arrivate grandi affermazioni: Jannik Sinner ha dominato la stagione tennistica prima di fermarsi per un infortunio al ginocchio, mentre l'Italia ha vinto la Coppa Davis e il torneo più prestigioso al mondo. Nei motori si registrano il dominio dei team italiani in MotoGP, il trionfo di Nicolò Bulega in Superbike e il Mondiale di Formula 1 vinto a vent'anni da Kimi Antonelli, primo italiano a riuscirci dopo 73 anni. Nelle discipline invernali e acquatiche, Arianna Fontana ha raggiunto a Milano Cortina il primato di 14 medaglie olimpiche, Chiara Pellacani ha vinto cinque ori europei nei tuffi e Sara Curtis ha ottenuto due ori e diversi primati mondiali. Si sono distinti anche i ritorni alla vittoria di Federica Brignone, Francesca Lollobrigida e Gianmarco Tamberi, insieme ai successi di Laura Pirovano, Nadia Battocletti e Yeman Crippa.\n\nNegli sport di squadra, la nazionale di rugby ha superato per la prima volta l'Inghilterra, il flag football è arrivato secondo ai Mondiali qualificandosi per le Olimpiadi del 2028, il cricket ha vinto una partita iridata e il baseball ha battuto gli Stati Uniti. Nel calcio, a fronte della terza mancata qualificazione consecutiva ai Mondiali maschili e di mesi di caos istituzionale conclusi con l'elezione di Adriano Galliani in Federcalcio, l’Italia Under 17 ha vinto il Mondiale, mentre la selezione femminile si è qualificata alla rassegna del 2027.",
+      "fullSummary": "In pista e in acqua, sugli sci, sulle macchine e sulle moto, con le racchette e, per una volta, pure con le mazze e le palle ovali",
       "source": "Il Post",
       "url": "https://www.ilpost.it/2026/12/29/sport-italiano-nel-2026-come-andata-vittorie-atleti-crisi-calcio/"
     },
@@ -117,7 +117,7 @@
       "cat": "scienza",
       "title": "C&#039;è vita all&#039;interno delle nubi di Venere?",
       "summary": "La missione per prelevare campioni dalle nubi di Venere e portarli sulla Terra, se approvata, potrebbe cambiare il modo in cui esploriamo lo…",
-      "fullSummary": "La missione per prelevare campioni dalle nubi di Venere e portarli sulla Terra, se approvata, potrebbe cambiare il modo in cui esploriamo lo Spazio.",
+      "fullSummary": "La NASA ha concesso un finanziamento di Fase II da 750.000 dollari in due anni, tramite il programma NIAC, al progetto guidato da Christopher Carr per studiare la fattibilità del recupero di campioni di atmosfera e nubi di Venere. Sebbene la superficie venusiana presenti condizioni estreme di temperatura e pressione, tra i 48 e i 60 chilometri di quota l'ambiente è più mite. In questa fascia persistono nubi di acido solforico concentrato, un solvente alternativo all'acqua che potrebbe ospitare reazioni chimiche peculiari e dove molecole organiche riescono a resistere. Inoltre, resta ancora ignota la natura di una sostanza atmosferica che assorbe circa metà dell'energia ultravioletta solare.\n\nL'iniziativa si inserisce nel programma in tre fasi denominato Morning Star Missions. Il primo passo è una missione privata sviluppata da Rocket Lab e MIT, che utilizzerà un nefelometro laser per cercare molecole organiche. Il secondo prevede un pallone atmosferico per valutare l'abitabilità chimica e la composizione delle nubi. La terza e più complessa fase consisterà nel prelievo e nel ritorno dei campioni sulla Terra. Questa operazione richiederà una sequenza critica priva di errori: una sonda raccoglierà gas e aerosol sostenuta da un pallone, quindi trasferirà il materiale sul razzo Venus Ascent Vehicle. Il velivolo dovrà decollare da una piattaforma oscillante in un'atmosfera densa e priva di campo magnetico, agganciare autonomamente un orbiter e infine spedire una capsula protetta verso la Terra.\n\nOltre alle sfide ingegneristiche, il piano deve garantire rigorosi protocolli di protezione planetaria per evitare contaminazioni reciproche. Il gruppo di ricerca ha già testato collettori, sistemi per maneggiare l'acido solforico e prototipi di palloni e paracadute. Nella Fase II definirà le tecnologie necessarie, sfruttando sistemi di progettazione assistiti da intelligenza artificiale e traendo insegnamento dalla cancellata missione Mars Sample Return, pur consapevole che la realizzazione richiederà anni di sviluppo e cospicui investimenti.",
       "source": "Focus.it",
       "url": "https://www.focus.it/scienza/spazio/catturare-le-nubi-di-venere-per-analizzarle-c-e-vita-al-loro-interno"
     },
@@ -128,6 +128,14 @@
       "fullSummary": "Basta aggiungere un promemoria che inviti il medico a un’ulteriore riflessione prima di scrivere la ricetta per ridurre di quasi il 20% le prescrizioni di oppioidi.",
       "source": "Focus.it",
       "url": "https://www.focus.it/scienza/salute/usa-un-metodo-facile-per-ridurre-le-prescrizioni-di-oppioidi"
+    },
+    {
+      "cat": "storia",
+      "title": "La scienza della città di ghiaccio in Cina",
+      "summary": "&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Ad Harbin, dove le temperature invernali possono scendere sotto i &amp;minus;30 &amp;deg;C, sorge …",
+      "fullSummary": "&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Ad Harbin, dove le temperature invernali possono scendere sotto i &amp;minus;30 &amp;deg;C, sorge il pi&amp;ugrave; grande parco di ghiaccio e neve del mondo: ecco la fisica, la termodinamica e l&#039;ingegneria che rendono possibile questa metropoli effimera.&lt;/p&gt;",
+      "source": "Focus.it",
+      "url": "https://www.focus.it/cultura/curiosita/harbin-ice-snow-world-citta-ghiaccio-record"
     },
     {
       "cat": "storia",
@@ -152,14 +160,6 @@
       "fullSummary": "Sul retro di un atto legale dell&#039;Egitto romano riaffiora un frammento inedito dell&#039;Apocalisse di Giovanni con parte del messaggio di Cristo a Efeso.",
       "source": "Focus.it",
       "url": "https://www.focus.it/cultura/storia/retro-atto-romano-messaggio-cristo-efeso-papiro-98"
-    },
-    {
-      "cat": "storia",
-      "title": "Il dinosauro di Clint Eastwood",
-      "summary": "&lt;p&gt;Clint Eastwood non avr&amp;agrave; fatto la storia della scienza come quella del cinema, ma lo zampino ce l&#039;ha messo, suo malg…",
-      "fullSummary": "&lt;p&gt;Clint Eastwood non avr&amp;agrave; fatto la storia della scienza come quella del cinema, ma lo zampino ce l&#039;ha messo, suo malgrado: chiedete a un dinosauro spagnolo, a un neurone e a quattro macachi.&lt;/p&gt;",
-      "source": "Focus.it",
-      "url": "https://www.focus.it/cultura/curiosita/il-dinosauro-di-clint-eastwood"
     },
     {
       "cat": "tech",
