@@ -1,11 +1,19 @@
 {
-  "generatedAt": "2027-01-01T06:16:41.974Z",
+  "generatedAt": "2027-01-01T15:09:27.474Z",
   "items": [
+    {
+      "cat": "politica",
+      "title": "Cos&#8217;è successo quest&#8217;anno nella politica italiana, in 25 foto",
+      "summary": "Quella che ha innescato la crisi tra Meloni e Trump ma anche quella di Mattarella con Anna Pepe, e poi tutto il resto",
+      "fullSummary": "Quella che ha innescato la crisi tra Meloni e Trump ma anche quella di Mattarella con Anna Pepe, e poi tutto il resto",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/31/foto-anno-politica-italiana/"
+    },
     {
       "cat": "politica",
       "title": "Una legge di bilancio pensata soprattutto per le elezioni",
       "summary": "Il governo ha puntato su piccoli bonus e misure che scadono già nel 2027, poi rinnovarle sarà un problema di chi arriva dopo",
-      "fullSummary": "L’ultima legge di bilancio approvata prima delle prossime elezioni politiche si caratterizza per una prevalenza di misure temporanee e a breve termine, volte principalmente a raccogliere consenso elettorale, a fronte di scarse risorse finanziarie e di un impatto stimato sulla crescita economica di appena lo 0,2 per cento del PIL. Complessivamente, il 41 per cento degli interventi risulta provvisorio, mentre l’11 per cento delle misure formalmente permanenti dispone di coperture finanziate soltanto per pochi anni, rinviando l'onere del rifinanziamento al futuro esecutivo.\n\nTra i principali provvedimenti a termine figura la riduzione dell’IRPEF dal 43 al 33 per cento per la fascia di reddito compresa tra 50 e 55mila euro, valida esclusivamente per il 2027. Limitati al medesimo anno sono anche diversi interventi rivolti alla popolazione anziana, come una nuova deroga per l’uscita anticipata verso la pensione e un contributo di 300 euro per le spese sanitarie destinato agli over 75 con redditi fino a 28mila euro, oltre alla sospensione annuale del superbollo per specifiche potenze automobilistiche.\n\nAl contrario, acquistano carattere definitivo l'esenzione dal bollo auto a partire dal 2027 per un veicolo a persona fino a 80 kW e l’innalzamento a 100mila euro della soglia massima di fatturato per accedere al regime forfettario della flat tax riservato ai lavoratori autonomi.\n\nSecondo l’Ufficio parlamentare di bilancio, la carenza di riforme strutturali orientate alla produttività e agli investimenti limita gli effetti espansivi del testo. Al contempo, il costo delle misure transitorie – quantificato dall'UPB in 8,8 miliardi nel 2027 e 4,7 miliardi nel 2028 – genera pesanti ripercussioni sulla gestione dei conti pubblici successivi. Tale meccanismo produce un effetto analogo a quello delle passate clausole di salvaguardia, migliorando temporaneamente i saldi presenti ma scaricando sui governi futuri la complessa necessità di reperire adeguate coperture finanziarie per evitare aumenti fiscali o la revoca delle agevolazioni.",
+      "fullSummary": "Il governo ha puntato su piccoli bonus e misure che scadono già nel 2027, poi rinnovarle sarà un problema di chi arriva dopo",
       "source": "Il Post",
       "url": "https://www.ilpost.it/2026/12/30/legge-di-bilancio-2027-bonus-misure-in-scadenza/"
     },
@@ -13,7 +21,7 @@
       "cat": "politica",
       "title": "Su Cuba il governo italiano è stato molto cauto",
       "summary": "Anche le dichiarazioni critiche sono state prudenti e Giorgia Meloni non si è nemmeno esposta personalmente",
-      "fullSummary": "Anche le dichiarazioni critiche sono state prudenti e Giorgia Meloni non si è nemmeno esposta personalmente",
+      "fullSummary": "A seguito del bombardamento statunitense del porto dell’Avana, ordinato dal presidente Donald Trump per colpire presunte infrastrutture legate ai droni cubani, il governo italiano ha mantenuto una posizione improntata alla prudenza. L'esecutivo ha preso le distanze dall'operazione senza condannarla formalmente, in linea con l'atteggiamento cauto espresso dalla maggior parte dell'Unione Europea. La presidente del Consiglio Giorgia Meloni non è intervenuta direttamente; una nota diffusa da Palazzo Chigi ha posto l'attenzione sulla tutela degli italiani a Cuba e ha auspicato il rispetto del diritto internazionale per scongiurare un'escalation militare. I toni sono risultati moderati, a differenza dei duri scontri verbali avuti in precedenza tra Meloni e Trump.\n\nL'invito a evitare nuove azioni militari è stato ribadito dal ministro degli Esteri Antonio Tajani, che ha respinto i paragoni tra l'attacco americano e l'invasione russa dell'Ucraina, criticando al contempo le colpe del regime comunista cubano. Tale confronto è stato invece avanzato sia da Roberto Vannacci, leader di Futuro Nazionale, che ha sollecitato sanzioni verso gli Stati Uniti analoghe a quelle contro Mosca, sia da Giuseppe Conte del Movimento 5 Stelle, il quale ha rimproverato a Meloni l'adozione di doppi standard sul diritto all'autodeterminazione.\n\nAll'interno della compagine governativa si sono registrate posizioni differenti. Il ministro della Difesa Guido Crosetto ha espresso la critica più netta, sostenendo che ogni attacco a una nazione sovrana calpesta le regole della convivenza internazionale, pur condannando il regime dell'Avana e attribuendo alla Russia l'origine dell'attuale instabilità. Il vicepresidente del Consiglio Matteo Salvini ha auspicato il ricorso alla diplomazia, ma ha dichiarato che la vera minaccia per l'Occidente risiede nell'Islam fanatico e politico. L'azione militare di Washington si inserisce in un quadro di embargo vigente dal 1962 e di un recente incremento delle pressioni statunitensi nel 2026.",
       "source": "Il Post",
       "url": "https://www.ilpost.it/2026/12/30/governo-italiano-reazioni-attacco-stati-uniti-cuba/"
     },
@@ -21,49 +29,65 @@
       "cat": "politica",
       "title": "Giuli ha inserito Pietrangelo Buttafuoco nel consiglio d&#8217;amministrazione della fondazione del Vittoriale",
       "summary": "",
-      "fullSummary": "Il ministro della Cultura Alessandro Giuli ha inserito Pietrangelo Buttafuoco all'interno del consiglio d’amministrazione della fondazione del Vittoriale degli Italiani. Questo ente fa riferimento al complesso monumentale situato sul lago di Garda, che il poeta Gabriele d’Annunzio fece costruire a partire dall'anno 1921 e all'interno del quale visse fino alla sua morte, sopraggiunta nel 1938.\n\nPietrangelo Buttafuoco ricopre attualmente la carica di presidente della fondazione della Biennale di Venezia. Nel corso della scorsa primavera, Buttafuoco si era scontrato con il ministro Giuli: il motivo del disaccordo era legato alla sua decisione di aprire il padiglione della Russia durante la sessantunesima edizione della Biennale di Venezia. Questa scelta era stata portata avanti da Buttafuoco nonostante la contrarietà e l’opposizione formale manifestata dal governo. Lo spazio del padiglione russo si trovava infatti chiuso dal 2022 per via dell’invasione russa dell’Ucraina. Secondo le informazioni riferite dal quotidiano Corriere della Sera, il ministro Giuli non ha cambiato idea sulla questione della Biennale, ma ha deciso lo stesso di conferire questo nuovo incarico nel consiglio d’amministrazione a Buttafuoco.\n\nLa nomina di Buttafuoco è stata decisa in un momento particolarmente complicato per il ministero della Cultura. La scorsa settimana, infatti, diversi dirigenti del dicastero hanno scelto di dimettersi a causa della decisione assunta da Giuli di licenziare la capa di gabinetto del ministero, Valentina Gemignani. Questo provvedimento segue altri allontanamenti decisi in precedenza dallo stesso ministro: nel corso del mese di maggio, infatti, Giuli aveva già licenziato Emanuele Merlino ed Elena Proietti, che svolgevano rispettivamente le funzioni di capo della segreteria tecnica del ministero e di segretaria personale.",
+      "fullSummary": "Secondo quanto riportato nell'articolo, il ministro della Cultura Alessandro Giuli ha inserito Pietrangelo Buttafuoco all'interno del consiglio d’amministrazione della fondazione del Vittoriale degli Italiani. La struttura in questione è il complesso situato sulle rive del lago di Garda che il poeta Gabriele d’Annunzio fece costruire a partire dal 1921 e nel quale trascorse la propria esistenza fino alla morte, sopraggiunta nel 1938.\n\nButtafuoco è il presidente della fondazione della Biennale di Venezia e, proprio nella scorsa primavera, si era scontrato con il ministro Giuli a causa della decisione di riaprire il padiglione russo durante la 61esima edizione della Biennale di Venezia. Tale riapertura era stata deliberata da Buttafuoco nonostante la formale opposizione manifestata dal governo, tenendo conto che il padiglione della Russia era rimasto chiuso a partire dal 2022 come conseguenza diretta dell’invasione russa ai danni dell’Ucraina. Secondo le informazioni fornite dal quotidiano Corriere della Sera, Giuli non ha mutato il proprio orientamento critico in merito alla questione della Biennale, ma ha comunque stabilito di assegnare questo nuovo incarico a Buttafuoco.\n\nLa nomina di Buttafuoco è maturata all'interno di un contesto particolarmente complicato per il ministero della Cultura. Soltanto la scorsa settimana, infatti, diversi dirigenti dell'amministrazione hanno presentato le proprie dimissioni a causa della scelta di Giuli di licenziare la capa di gabinetto del ministero, Valentina Gemignani. Tale situazione si inserisce in un quadro di ulteriori tensioni interne nell'organico, dato che già nel mese di maggio il ministro Giuli aveva proceduto al licenziamento di Emanuele Merlino, che ricopriva l'incarico di capo della segreteria tecnica del ministero, e di Elena Proietti, che vi operava in qualità di segretaria personale.",
       "source": "Il Post",
       "url": "https://www.ilpost.it/2026/12/30/nomina-pietrangelo-buttafuoco-cda-vittoriale-degli-italiani-alessandro-giuli/"
     },
     {
-      "cat": "politica",
-      "title": "Cosa cambia per te con la legge di bilancio: ma proprio per te",
-      "summary": "Rispondi a poche domande per sapere quali misure ti riguardano, dalla riduzione dell'Irpef al bollo auto, e con quali conseguenze",
-      "fullSummary": "Il parlamento ha approvato in via definitiva la legge di bilancio per il 2027, un provvedimento che include oltre duecento misure distribuite su materie molto diverse tra loro, dalle tasse alle pensioni e dal lavoro fino alla casa. Come avviene puntualmente ogni anno, a dispetto del lungo dibattito che accompagna l'iter, risulta spesso molto complicato comprendere in quale misura una legge che racchiude così tanti interventi eterogenei possa modificare in concreto la vita di ciascuno, rendendo difficile valutare quanto i singoli cittadini finiscano per guadagnarci e quanto, al contrario, ne risultino penalizzati.\n\nPer fare luce su questi cambiamenti viene messo a disposizione uno strumento informativo. Rispondendo semplicemente a poche domande, ciascun utente ha l'opportunità di sapere quali misure lo riguardino direttamente – spaziando da ambiti come la riduzione dell'Irpef fino a voci come il bollo auto – e con quali conseguenze pratiche. Il sistema prende in esame le misure principali e, basandosi sulle risposte fornite, chiarisce cosa e soprattutto quanto cambi rispetto a prima, offrendo anche appositi link per chi desideri approfondire ulteriormente i dettagli.\n\nLa legge di bilancio è un atto che deve essere approvato ogni anno per stabilire come lo Stato intenda reperire e spendere i soldi nell'anno successivo, definendo altresì le modalità per finanziare tali interventi. Quella per l'anno prossimo presenta un valore di circa 26 miliardi di euro, una cifra che tuttavia non coincide affatto con la spesa complessiva dello Stato, la quale è invece stimata attorno a 1.200 miliardi di euro. L'importo della legge di bilancio, infatti, segnala unicamente la portata degli interventi aggiuntivi rispetto alla legislazione vigente, ossia allo stato delle cose, indicando chiaramente anche il modo in cui si intende finanziare ciascuna di queste misure.",
+      "cat": "mondo",
+      "title": "Le prime foto del 2027",
+      "summary": "Cioè quelle di chi ha già festeggiato il Capodanno, da vari paesi del mondo",
+      "fullSummary": "L’articolo fornisce una rassegna informativa sull’inizio del nuovo anno, documentando in modo dettagliato come il 2027 sia già cominciato in differenti parti del pianeta e presentando le prime fotografie relative a chi ha già festeggiato il Capodanno in vari paesi del mondo. L'esposizione illustra i diversi festeggiamenti che hanno già avuto luogo a livello internazionale, dando conto puntuale di come l'arrivo dell'anno 2027 sia stato accolto a partire dalle prime ore in varie aree geografiche.\n\nAll'interno del testo viene specificato con precisione che il primo posto in assoluto dove gli abitanti hanno festeggiato l’inizio dell'anno nuovo è Kiritimati, un atollo appartenente allo stato di Kiribati, situato nelle acque dell’oceano Pacifico. Dal punto di vista del riferimento temporale orario, a Kiritimati il 2027 è cominciato esattamente quando in Italia erano le 11 del mattino, momento che ha segnato il primissimo avvio ufficiale delle celebrazioni per il nuovo anno nel mondo.\n\nOltre all'atollo di Kiritimati, l’articolo segnala che il Capodanno si festeggia già anche in molti altri paesi del globo terrestre. L'elenco fornito include espressamente l’Australia, la Cina, la Malaysia, la Thailandia e la Corea del Sud, a cui si aggiungono ulteriori stati quali il Pakistan, la Siria, l'Ucraina e la Turchia. In tutte queste nazioni menzionate, infatti, l'anno 2027 è già iniziato e le persone hanno dato pieno avvio ai relativi festeggiamenti.\n\nInfine, il testo fa riferimento diretto alle immagini fotografiche collegate a questi eventi, le quali mostrano scene animate da gente allegra scesa per strada per celebrare la ricorrenza del Capodanno. Tali testimonianze visive documentano chiaramente la presenza di luminarie decorative e di tanti fuochi artificiali che accompagnano e caratterizzano i festeggiamenti nei diversi luoghi citati. Nel complesso, queste prime foto testimoniano visivamente i festeggiamenti di Capodanno e l’ingresso nel 2027 da parte di chi, in varie parti del mondo, ha già salutato l'arrivo dell'anno nuovo.",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/29/cosa-cambia-per-te-legge-bilancio/"
+      "url": "https://www.ilpost.it/2026/12/31/prime-foto-2027-capodanno/"
     },
     {
       "cat": "mondo",
-      "title": "Cuba dice che non si «inginocchierà davanti all&#8217;impero» statunitense",
-      "summary": "Il presidente cubano ha deriso i bombardamenti statunitensi, e sostenuto che Cuba non comporti alcuna minaccia per gli Stati Uniti",
-      "fullSummary": "Il presidente cubano ha deriso i bombardamenti statunitensi, e sostenuto che Cuba non comporti alcuna minaccia per gli Stati Uniti",
+      "title": "I soldati ucraini combattevano anche con i paramilitari in Sudan",
+      "summary": "Secondo il Wall Street Journal hanno aiutato le Rapid Support Forces nell'assedio di Al Fashir, uno degli episodi più violenti della guerra …",
+      "fullSummary": "Secondo un’inchiesta del Wall Street Journal, operatori di droni dell’intelligence militare ucraina (HUR) hanno preso parte all’assedio della città sudanese di Al Fashir a fianco dei paramilitari delle Rapid Support Forces (RSF). L'operazione ha portato alla caduta della città e al massacro di almeno seimila persone da parte dei miliziani, oltre all'uccisione di oltre 460 individui nell'ultimo ospedale locale, stando a un rapporto ONU del febbraio 2026.\n\nNel conflitto civile sudanese, scoppiato nel 2023 tra l'esercito regolare e le RSF, Russia e Ucraina sono intervenute su fronti opposti. Inizialmente, la Russia sosteneva le RSF tramite i mercenari del gruppo Wagner per tutelare i propri interessi nelle miniere d’oro, mentre l’Ucraina aveva inviato circa cento soldati (poi saliti a trecento), guidati da Kyrylo Budanov, a supporto dell’esercito regolare per contrastare l'influenza di Mosca.\n\nNell’estate del 2024 le alleanze si sono invertite: la Russia ha scelto di appoggiare l’esercito sudanese per allinearsi con l'Iran e ottenere una base navale a Port Sudan, spingendo di conseguenza l'Ucraina a passare dalla parte delle RSF. Durante l’assedio di Al Fashir, durato fino a ottobre 2025, il supporto dei droni ucraini è risultato determinante nel colpire i bersagli indicati dalle milizie.\n\nTuttavia, tra i militari ucraini e i paramilitari sono emerse forti tensioni: le RSF hanno indicato bersagli umanitari e proposto l’uccisione di prigionieri, richieste respinte dagli ucraini, che hanno dichiarato di non aver attaccato civili né partecipato direttamente all'occupazione. Con il passare del tempo, i soldati ucraini hanno avvertito di stare combattendo una guerra altrui.\n\nUn’ulteriore ipotesi lega la collaborazione con le RSF a uno scambio di favori con gli Emirati Arabi Uniti, attivi nella mediazione tra Russia e Ucraina. Ad oggi, secondo fonti interne a entrambe le parti, i militari ucraini hanno abbandonato il Sudan, mentre il governo di Kiev non ha rilasciato commenti.",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/31/presidente-cuba-non-si-inginocchia-impero-statunitense/"
+      "url": "https://www.ilpost.it/2026/12/31/ucraina-sudan-al-fashir/"
     },
     {
       "cat": "mondo",
-      "title": "La società che gestisce Snapchat pagherà almeno 350 milioni di dollari per chiudere una causa in cui era accusata di creare dipendenza",
+      "title": "I giornali statunitensi scrivono che Trump sta valutando nuovi bombardamenti sull&#8217;Iran",
       "summary": "",
-      "fullSummary": "Snap, la società che gestisce la piattaforma social Snapchat, ha accettato di pagare 350 milioni di dollari (pari a circa 330 milioni di euro) per chiudere una causa legale avviata da un gruppo di stati americani, i quali l’avevano formalmente accusata di non fare abbastanza per tutelare i propri utenti più giovani. Nello specifico, erano stati trentanove procuratori statunitensi a promuovere l'azione legale contro l'azienda, sostenendo che questa avesse progettato la piattaforma in modo da creare dipendenza e imputandole inoltre l'adozione di procedure per la sicurezza dei minori giudicate poco efficaci.\n\nL'importo economico stabilito potrebbe tuttavia salire ulteriormente e raggiungere una quota pari a 500 milioni di dollari (l’equivalente di circa 470 milioni di euro). Questo incremento potrà avvenire se anche gli altri stati americani che avevano intentato causa all'azienda, ma che inizialmente non erano stati inclusi nei termini dell'intesa, decideranno di aderire successivamente all'accordo stesso.\n\nSnapchat, social network fondato nell'anno 2011, si è distinto nel tempo per aver anticipato diverse tendenze di Internet; la più nota tra queste è stata la funzione concepita per condividere fotografie che restano visibili soltanto per un periodo di 24 ore, un formato oggi diffusissimo sul web con il nome di “Stories”.\n\nL’intesa raggiunta ora stabilisce che Snap debba introdurre nuove funzionalità all'interno della propria applicazione: queste novità saranno espressamente dedicate a limitare il tempo di utilizzo del servizio, a filtrare i contenuti per adulti e a bloccare gli account considerati sospetti. Il patto concordato dall'azienda giunge in seguito a quello stipulato per motivi del tutto simili lo scorso agosto da Meta, la società che controlla Facebook, Instagram e WhatsApp, la quale aveva a sua volta accettato di sborsare una cifra fino a 18 miliardi di dollari per chiudere la propria vicenda giudiziaria.",
+      "fullSummary": "I giornali statunitensi scrivono che Trump sta valutando nuovi bombardamenti sull&#8217;Iran",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/31/snapchat-accordo-500-milioni-di-dollari-dipendenza/"
+      "url": "https://www.ilpost.it/2026/12/31/nuovi-bombardamenti-iran-giornali/"
     },
     {
       "cat": "mondo",
-      "title": "Cuba ha negato che ci siano negoziati in corso con gli Stati Uniti, smentendo quello che aveva detto Trump",
-      "summary": "",
-      "fullSummary": "Cuba ha negato che ci siano negoziati in corso con gli Stati Uniti, smentendo quello che aveva detto Trump",
+      "title": "A Cuba non c&#8217;è un&#8217;altra Delcy Rodríguez",
+      "summary": "Gli Stati Uniti vorrebbero replicare il \"modello Venezuela\", ma non trovano un leader disposto a fare i loro interessi",
+      "fullSummary": "Gli Stati Uniti vorrebbero replicare il \"modello Venezuela\", ma non trovano un leader disposto a fare i loro interessi",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/30/cuba-governo-nega-dialogo-stati-uniti-trump/"
+      "url": "https://www.ilpost.it/2026/12/31/cambio-regime-cuba-delcy-rodriguez-stati-uniti/"
     },
     {
-      "cat": "mondo",
-      "title": "L&#8217;esercito israeliano ha bombardato un autobus a Tripoli, in Libano: dice che trasportava armi di Hezbollah",
-      "summary": "",
-      "fullSummary": "L&#8217;esercito israeliano ha bombardato un autobus a Tripoli, in Libano: dice che trasportava armi di Hezbollah",
+      "cat": "sport",
+      "title": "Quando c’è poco tempo per pensare, Magnus Carlsen è ancora il più forte",
+      "summary": "Ha vinto di nuovo i Mondiali di scacchi in modalità lampo, a fatica e facendo polemica",
+      "fullSummary": "Ha vinto di nuovo i Mondiali di scacchi in modalità lampo, a fatica e facendo polemica",
       "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/30/israele-bombardamento-bus-libano/"
+      "url": "https://www.ilpost.it/2026/12/31/magnus-carlsen-mondiali-lampo-scacchi/"
+    },
+    {
+      "cat": "sport",
+      "title": "In Eurolega l&#8217;Olimpia Milano ha battuto pure la Virtus Bologna",
+      "summary": "Per Milano è la nona vittoria di fila nella più importante competizione europea di basket; per Bologna la prima sconfitta nella sua nuova ar…",
+      "fullSummary": "Per Milano è la nona vittoria di fila nella più importante competizione europea di basket; per Bologna la prima sconfitta nella sua nuova arena",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/31/olimpia-milano-virtus-bologna-eurolega-nove-vittorie-di-fila/"
+    },
+    {
+      "cat": "sport",
+      "title": "Un anno di sport, con le foto",
+      "summary": "Le Olimpiadi e i Mondiali di calcio, le vittorie di Kimi Antonelli e di Sara Curtis, la prima maratona sotto le due ore e tante altre cose",
+      "fullSummary": "Le Olimpiadi e i Mondiali di calcio, le vittorie di Kimi Antonelli e di Sara Curtis, la prima maratona sotto le due ore e tante altre cose",
+      "source": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/31/foto-sport-momenti-2026/"
     },
     {
       "cat": "sport",
@@ -72,30 +96,6 @@
       "fullSummary": "Un torneo che nemmeno doveva giocare, e dal quale torna a casa con oltre 5 milioni di euro",
       "source": "Il Post",
       "url": "https://www.ilpost.it/2026/12/30/musetti-six-kings-slam-djokovic/"
-    },
-    {
-      "cat": "sport",
-      "title": "La Costa Blanca è piena di ciclisti",
-      "summary": "È un’area della Spagna perfetta per allenarsi in inverno: c’è chi se ne lamenta e perfino chi ha messo puntine sulla strada",
-      "fullSummary": "È un’area della Spagna perfetta per allenarsi in inverno: c’è chi se ne lamenta e perfino chi ha messo puntine sulla strada",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/30/costa-blanca-ciclisti-problema/"
-    },
-    {
-      "cat": "sport",
-      "title": "Gianluigi Buffon dice che sta vivendo un «delirio esistenziale»",
-      "summary": "Perché si è iscritto all'ultimo anno di ragioneria: tra le altre cose sta studiando Verga, e la notte pensa a Rosso Malpelo",
-      "fullSummary": "Perché si è iscritto all'ultimo anno di ragioneria: tra le altre cose sta studiando Verga, e la notte pensa a Rosso Malpelo",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/30/gianluigi-buffon-calcio-nazionale-diploma/"
-    },
-    {
-      "cat": "sport",
-      "title": "I Golden State Warriors hanno scaricato Draymond Green",
-      "summary": "Era lì dal 2012, e da giocatore atipico e controverso era stato determinante nei loro quattro titoli NBA",
-      "fullSummary": "Era lì dal 2012, e da giocatore atipico e controverso era stato determinante nei loro quattro titoli NBA",
-      "source": "Il Post",
-      "url": "https://www.ilpost.it/2026/12/30/draymond-green-golden-state-warriors-nba-trade-wizards/"
     },
     {
       "cat": "scienza",
@@ -163,6 +163,14 @@
     },
     {
       "cat": "tech",
+      "title": "Stop agli occhiali smart di Meta nei Paesi Bassi",
+      "summary": "Il tribunale di Amsterdam vieta la vendita degli occhiali Meta nei Paesi Bassi e l&#039;uso dei video per l&#039;AI: rischiano una multa di …",
+      "fullSummary": "Il tribunale di Amsterdam vieta la vendita degli occhiali Meta nei Paesi Bassi e l&#039;uso dei video per l&#039;AI: rischiano una multa di 100 mila euro al giorno.",
+      "source": "Focus.it",
+      "url": "https://www.focus.it/tecnologia/hi-tech/occhiali-smart-meta-vietati-paesi-bassi-tribunale-amsterdam-privacy"
+    },
+    {
+      "cat": "tech",
       "title": "IA, le previsioni per il 2027",
       "summary": "Un esperimento statunitense con il chatbot Claude ha provato a indovinare gli eventi chiave del 2027 mese per mese: abbiamo replicato la sfi…",
       "fullSummary": "Un esperimento statunitense con il chatbot Claude ha provato a indovinare gli eventi chiave del 2027 mese per mese: abbiamo replicato la sfida in chiave italiana con Gemini, vincolando il modello a dati reali e dossier aperti.",
@@ -184,14 +192,6 @@
       "fullSummary": "Un’ora di sonno persa può renderci più esposti alle truffe online: dopo il cambio dell’ora i dipendenti di una grande azienda hanno cliccato di più sulle e-mail di phishing.",
       "source": "Focus.it",
       "url": "https://www.focus.it/tecnologia/il-cambio-dell-ora-ci-rende-piu-vulnerabili-al-phishing"
-    },
-    {
-      "cat": "tech",
-      "title": "Dentro la fabbrica del futuro",
-      "summary": "",
-      "fullSummary": "Dentro la fabbrica del futuro",
-      "source": "Focus.it",
-      "url": "https://www.focus.it/tecnologia/innovazione/contenuto-sponsorizzato-fabbrica-del-futuro-adv"
     }
   ]
 }
